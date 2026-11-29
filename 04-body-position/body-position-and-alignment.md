@@ -5,7 +5,7 @@ aliases: ["Tư Thế Thân Ngang & Trục Đầu", "body-position-and-alignment"
 
 # Tư Thế Thân Ngang & Trục Đầu–Hông (*Body Position & Alignment*)
 
-> **Thuộc phần:** `04-body-position/` | **Trình độ:** Cơ bản → Nâng cao | **Thời gian đọc:** ~11 phút
+  **Thuộc phần:** `04-body-position/` | **Trình độ:** Cơ bản → Nâng cao | **Thời gian đọc:** ~11 phút
 
 ## Tổng Quan (Overview)
 Mọi kỹ thuật tay và chân trong bơi sải đều chỉ phát huy tối đa tác dụng khi được xây trên một **khung thân ngang, thẳng trục và ổn định**. Nếu đầu ngẩng cao 10 cm, hông lập tức rơi xuống 20–30 cm, biến cơ thể từ một chiếc thuyền kayak thuôn dài thành một chiếc sà lan chắn nước. Chương này hướng dẫn cách thiết lập tư thế thân ngang chuẩn mực để bơi nhanh hơn mà tay nhẹ hơn.
@@ -43,13 +43,13 @@ $$A(\theta) \approx A_0 \cos\theta + L \cdot w \cdot \sin\theta$$
 
 ```mermaid
 flowchart TD
-    A["Vị trí đầu & ánh mắt"] --> B{"Góc nhìn?"}
-    B -->|"Nhìn đáy hồ (0–15°)<br/>Cổ trung tính"| C["Cột sống ngực & thắt lưng thẳng"]
-    C --> D["Xương chậu trung tính<br/>Hông & gót chân tự nổi"]
-    D --> E["Diện tích cản A tối thiểu<br/>Tốc độ cao, tay nhẹ"]
-    B -->|"Ngẩng đầu (> 30°)<br/>Nhìn tường đích"| F["Gập cổ → Võng lưng dưới"]
-    F --> G["Hông & chân chìm 15–20°<br/>Tăng gấp đôi Form Drag"]
-    G --> H["Phải gồng tay & đập chân mạnh<br/>Hụt hơi sớm"]
+    A["Vị trí đầu & ánh mắt"] --  B{"Góc nhìn?"}
+    B -- |"Nhìn đáy hồ (0–15°)<br/ Cổ trung tính"| C["Cột sống ngực & thắt lưng thẳng"]
+    C --  D["Xương chậu trung tính<br/ Hông & gót chân tự nổi"]
+    D --  E["Diện tích cản A tối thiểu<br/ Tốc độ cao, tay nhẹ"]
+    B -- |"Ngẩng đầu (  30°)<br/ Nhìn tường đích"| F["Gập cổ → Võng lưng dưới"]
+    F --  G["Hông & chân chìm 15–20°<br/ Tăng gấp đôi Form Drag"]
+    G --  H["Phải gồng tay & đập chân mạnh<br/ Hụt hơi sớm"]
 ```
 
 ---
@@ -65,7 +65,7 @@ Khi trục đầu–hông nằm phẳng `< 5°`, nước tách đều qua đỉn
 4. **Cảm nhận gót chân "quét mặt nước"**: Khi bơi đúng tư thế, gót chân và phần mông trên thỉnh thoảng phá nhẹ mặt nước mà không cần cố đá mạnh.
 
 ![Minh họa đường nước cắt qua đỉnh đầu và trục thẳng đầu–vai–hông–gót chân](../images/04-body-position-alignment.png)
-<!-- IMAGE_PROMPT: Technical underwater side profile of an elite freestyle swimmer showing a straight laser reference line passing through ear, shoulder, hip, knee, and ankle at < 5 degrees to the water surface, with waterline crossing the crown of the head and subtle bow wave pocket beside the cheek. -->
+<!-- IMAGE_PROMPT: Technical underwater side profile of an elite freestyle swimmer showing a straight laser reference line passing through ear, shoulder, hip, knee, and ankle at < 5 degrees to the water surface, with waterline crossing the crown of the head and subtle bow wave pocket beside the cheek. -- 
 
 ### Mẹo Nâng Cao (Advanced Tips)
 - **Bơi tốc độ cao (`< 1:25/100m`) vs Đường dài (`1:35–1:50/100m`)**: Ở tốc độ rất cao (Sprint), lực nâng thủy động tự nhiên đẩy phần vai và ngực cao hơn một chút (*Hydroplaning*), nên VĐV Sprint có thể nhìn chếch về trước `15–20°` mà hông vẫn nổi. Với người bơi dưới ngưỡng đó, nhìn thẳng đáy hồ `0–10°` luôn an toàn và hiệu quả hơn.
@@ -90,7 +90,7 @@ Khi trục đầu–hông nằm phẳng `< 5°`, nước tách đều qua đỉn
 - **Điểm khớp cần trích xuất (Keypoints):** `ear`, `shoulder`, `hip`, `knee`, `ankle`, đường mặt nước (`waterline_y`).
 - **Ngưỡng phát hiện lỗi tự động:**
   - **Đạt chuẩn:** Góc đầu–vai–hông `172–180°`; góc vai–hông–cổ chân `170–180°`; độ lệch trục ngang đầu so với hông từ góc trên cao `< 5 cm`.
-  - **Cảnh báo lỗi:** Góc cổ gập ra sau `> 25°`; độ sâu `hip_y` thấp hơn `shoulder_y` quá `15 cm`.
+  - **Cảnh báo lỗi:** Góc cổ gập ra sau `  25°`; độ sâu `hip_y` thấp hơn `shoulder_y` quá `15 cm`.
 
 ---
 
@@ -117,9 +117,9 @@ Khi trục đầu–hông nằm phẳng `< 5°`, nước tách đều qua đỉn
 | Chỉ số (Metric) | Người mới | Trung cấp | Nâng cao (`< 1:30/100m`) |
 | :--- | :---: | :---: | :---: |
 | **Góc thẳng trục Đầu–Vai–Hông** | `< 160°` | `165–172°` | `174–180°` |
-| **Độ nghiêng thân so với mặt nước ($\theta$)** | `> 12°` | `6–10°` | `< 5°` |
-| **Độ dao động ngang của đầu** | `> 10 cm` | `5–8 cm` | `< 3 cm` |
-| **Tốc độ bơi với Snorkel vs không Snorkel** | Chênh `> 10s/100m` | Chênh `4–8s/100m` | Chênh `< 3s/100m` |
+| **Độ nghiêng thân so với mặt nước ($\theta$)** | `  12°` | `6–10°` | `< 5°` |
+| **Độ dao động ngang của đầu** | `  10 cm` | `5–8 cm` | `< 3 cm` |
+| **Tốc độ bơi với Snorkel vs không Snorkel** | Chênh `  10s/100m` | Chênh `4–8s/100m` | Chênh `< 3s/100m` |
 
 ---
 

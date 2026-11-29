@@ -5,7 +5,7 @@ aliases: ["Kỹ Thuật Streamline", "streamline"]
 
 # Kỹ Thuật Streamline — Tư Thế Thuôn Dài Tối Thiểu Lực Cản
 
-> **Thuộc phần:** `04-body-position/` | **Trình độ:** Cơ bản → Nâng cao | **Thời gian đọc:** ~11 phút
+  **Thuộc phần:** `04-body-position/` | **Trình độ:** Cơ bản → Nâng cao | **Thời gian đọc:** ~11 phút
 
 ## Tổng Quan (Overview)
 **Streamline** không chỉ là động tác đạp tường ở đầu mỗi chiều bể — đó là **tư thế nhanh nhất mà cơ thể con người có thể đạt được trong nước** (thường vượt `2.0–2.5 m/s`), đồng thời là "khuôn mẫu chuẩn" định hình lại trục thân thuôn dài của bạn trước mỗi 25m hay 50m bơi. Làm chủ Streamline có thể giúp bạn rút ngay **3–6 giây mỗi 100m** trong bể 25m mà gần như không tốn thêm oxy.
@@ -42,10 +42,10 @@ Khóa Streamline chuẩn đòi hỏi sự kết hợp của **3 khớp then ch�
 
 ```mermaid
 flowchart LR
-    A["Bàn tay chồng khít<br/>(Ngón cái khóa mép tay dưới)"] --> B["Bắp tay kẹp chặt SAU TAI<br/>(Giấu gọn đỉnh đầu)"]
-    B --> C["Xương sườn thu gọn<br/>(Siết Core, không võng lưng)"]
-    C --> D["Chân khép sát & Duỗi mũi chân<br/>(Tối thiểu tiết diện A)"]
-    D --> E["Đạp tường ở độ sâu 0.6 m<br/>(Wave Drag ≈ 0, tốc độ MAX)"]
+    A["Bàn tay chồng khít<br/ (Ngón cái khóa mép tay dưới)"] --  B["Bắp tay kẹp chặt SAU TAI<br/ (Giấu gọn đỉnh đầu)"]
+    B --  C["Xương sườn thu gọn<br/ (Siết Core, không võng lưng)"]
+    C --  D["Chân khép sát & Duỗi mũi chân<br/ (Tối thiểu tiết diện A)"]
+    D --  E["Đạp tường ở độ sâu 0.6 m<br/ (Wave Drag ≈ 0, tốc độ MAX)"]
 ```
 
 ---
@@ -61,7 +61,7 @@ Cấu trúc "mũi nhọn hai bàn tay chồng lên nhau" đóng vai trò như **
 4. **Chờ đúng khoảnh khắc *Breakout***: Không vội quạt tay ngay! Đếm nhịp lướt (hoặc thực hiện 2–4 cú Dolphin Kick gọn) và chỉ bắt đầu sải tay đầu tiên khi cảm nhận vận tốc trượt vừa giảm xuống ngang bằng tốc độ bơi bình thường.
 
 ![Giải phẫu tư thế Streamline chuẩn so với lỗi mở tay chữ V và võng lưng](../images/04-streamline-tight-vs-loose.png)
-<!-- IMAGE_PROMPT: Clean hydrodynamic comparison diagram: Top shows tight torpedo Streamline underwater at 0.6m depth with hands stacked, biceps behind ears, flat lower back, pointed toes, and smooth laminar streamlines; Bottom shows loose V-arms, lifted head, arched back, and red turbulent wake vortices. -->
+<!-- IMAGE_PROMPT: Clean hydrodynamic comparison diagram: Top shows tight torpedo Streamline underwater at 0.6m depth with hands stacked, biceps behind ears, flat lower back, pointed toes, and smooth laminar streamlines; Bottom shows loose V-arms, lifted head, arched back, and red turbulent wake vortices. -- 
 
 ### Mẹo Nâng Cao (Advanced Tips)
 - **Đừng thở ở sải tay đầu tiên sau Streamline (*No Breath on First Stroke*)**: Lấy hơi ngay ở sải đầu tiên sau Breakout làm đánh rơi toàn bộ quán tính quý giá vừa tích lũy được. Hãy luyện thói quen **bơi ít nhất 1–2 sải đầu không thở** sau mỗi lần đạp tường.
@@ -86,7 +86,7 @@ Cấu trúc "mũi nhọn hai bàn tay chồng lên nhau" đóng vai trò như **
 - **Điểm khớp cần trích xuất (Keypoints):** `wrist`, `elbow`, `ear`, `shoulder`, `hip`, `ankle`.
 - **Ngưỡng phát hiện lỗi tự động:**
   - **Đạt chuẩn:** Đường nối `wrist → shoulder → hip → ankle` thẳng gần tuyệt đối (`175–180°`); độ sâu tâm thân `0.5–0.8 m`; khoảng cách hai cổ tay `< 5 cm`.
-  - **Cảnh báo lỗi:** Khoảng cách hai khuỷu/cổ tay `> 15 cm` (mở tay chữ V); độ sâu `< 0.3 m` (quá nông, bị Wave Drag); đầu nhô cao hơn đường nối `wrist–shoulder`.
+  - **Cảnh báo lỗi:** Khoảng cách hai khuỷu/cổ tay `  15 cm` (mở tay chữ V); độ sâu `< 0.3 m` (quá nông, bị Wave Drag); đầu nhô cao hơn đường nối `wrist–shoulder`.
 
 ---
 

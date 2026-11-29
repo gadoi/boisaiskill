@@ -19,7 +19,7 @@ Trong bơi lội, **lực cản là kẻ thù số 1 của tốc độ**. Khác 
 ## Lý Thuyết (Theory)
 Tổng lực cản thủy động ($F_{\text{total}}$) tác động lên người bơi là tổng hợp của **3 thành phần độc lập**:
 
-$$F_{\text{total}} = F_{\text{form}} + F_{\text{wave}} + F_{\text{friction}}$$
+> **3 thành phần lực cản:** Tổng lực cản = **Cản hình học (60–75%)** + **Cản sóng mặt nước (15–30%)** + **Cản ma sát da/đồ bơi (5–10%)**.
 
 1. **Form Drag (Lực cản hình học / áp suất — chiếm ~60–75% ở người bơi phong trào)**:
    - Sinh ra do **diện tích mặt cắt ngang ($A$)** hứng dòng nước ở phía trước và vùng xoáy áp suất thấp (*Wake Turbulence*) phía sau cơ thể.
@@ -37,7 +37,7 @@ $$F_{\text{total}} = F_{\text{form}} + F_{\text{wave}} + F_{\text{friction}}$$
 #### 1. Tốc độ giới hạn thân tàu (*Hull Speed*)
 Trong thủy động lực học tàu thủy, một vật thể dài $L$ di chuyển trên mặt nước có tốc độ tới hạn tỷ lệ với $\sqrt{L}$:
 
-$$v_{\text{hull}} \approx 1.25 \sqrt{L}$$
+> **Quy luật chiều dài thân tàu:** Thân người càng duỗi dài khi trượt (nhờ giữ 1 tay vươn phía trước), tốc độ lướt tối đa trước khi đụng sóng cản càng cao!
 
 - Khi bạn thu ngắn chiều dài hiệu dụng $L$ (do hai tay không vươn dài, co gối, hoặc rút tay sớm trước khi tay kia vào nước), tốc độ $v_{\text{hull}}$ giảm xuống — bạn sớm đụng "bức tường sóng" (*Wave Wall*) và càng cố quạt mạnh thì sóng đánh càng to mà không đi nhanh hơn.
 - Khi duy trì **Front-Quadrant Swimming** (luôn có 1 tay vươn dài phía trước đầu), chiều dài hiệu dụng $L$ tăng từ `~1.75 m` lên `~2.20 m`, giúp tăng tốc độ thân tàu lên **~12%** mà không tốn thêm công suất!

@@ -5,7 +5,7 @@ aliases: ["High Elbow Catch", "early-vertical-forearm"]
 
 # High Elbow Catch — Dựng Cẳng Tay Sớm (*Early Vertical Forearm — EVF*)
 
-> **Thuộc phần:** `09-catch/` | **Trình độ:** Trung cấp → Nâng cao | **Thời gian đọc:** ~13 phút
+  **Thuộc phần:** `09-catch/` | **Trình độ:** Trung cấp → Nâng cao | **Thời gian đọc:** ~13 phút
 
 ## Tổng Quan (Overview)
 Nếu phải chọn **một kỹ thuật duy nhất** tạo nên ranh giới giữa người bơi phong trào (`1:50–2:10/100m`) và người bơi tốc độ cao tay nhẹ (`< 1:30/100m`), đó chính là **High Elbow Catch — Early Vertical Forearm (EVF)**. EVF không phải là động tác dùng sức kéo, mà là kỹ thuật **dựng thẳng cẳng tay sớm như một bức tường chắn nước** ngay phía trước vai, biến cả bàn tay + cẳng tay thành mái chèo khổng lồ và kích hoạt trọn vẹn động cơ **cơ lưng rộng (Lat)**.
@@ -45,11 +45,11 @@ Cơ chế giải phẫu để dựng EVF đúng mà **không gây chấn thươn
 
 ```mermaid
 flowchart TD
-    A["Kết thúc Glide (10–15 cm dưới nước)<br/>Cánh tay duỗi thẳng trước vai"] --> B["Bước 1: Chúc nhẹ đầu ngón tay<br/>(Cổ tay gập nhẹ 10–15°)"]
-    B --> C["Bước 2: Giữ KHUỶU CAO cố định<br/>Xoay nhẹ vai trong + Gập khuỷu 100–120°"]
-    C --> D["Bước 3: Cẳng tay & Bàn tay dựng THẲNG ĐỨNG<br/>(Mặt trong hướng thẳng về phía chân)"]
-    D --> E["Diện tích mái chèo ×2.5<br/>95%+ lực hướng thẳng về sau"]
-    E --> F["Kích hoạt Hông + Cơ Xô (Lat)<br/>Kéo thân người lao vút qua điểm neo"]
+    A["Kết thúc Glide (10–15 cm dưới nước)<br/ Cánh tay duỗi thẳng trước vai"] --  B["Bước 1: Chúc nhẹ đầu ngón tay<br/ (Cổ tay gập nhẹ 10–15°)"]
+    B --  C["Bước 2: Giữ KHUỶU CAO cố định<br/ Xoay nhẹ vai trong + Gập khuỷu 100–120°"]
+    C --  D["Bước 3: Cẳng tay & Bàn tay dựng THẲNG ĐỨNG<br/ (Mặt trong hướng thẳng về phía chân)"]
+    D --  E["Diện tích mái chèo ×2.5<br/ 95%+ lực hướng thẳng về sau"]
+    E --  F["Kích hoạt Hông + Cơ Xô (Lat)<br/ Kéo thân người lao vút qua điểm neo"]
 ```
 
 ---
@@ -65,7 +65,7 @@ EVF biến nước từ một chất lỏng "trơn tuột" thành một điểm 
 4. **Kiểm tra vị trí bàn tay**: Ở đỉnh của pha EVF, bàn tay nằm thẳng dưới khuỷu tay (hơi lệch vào trong một chút nhưng **không bao giờ vượt quá trục giữa cơ thể**).
 
 ![Minh họa 3 bước dựng cẳng tay sớm EVF so với lỗi sụp khuỷu Dropped Elbow](../images/09-evf-high-elbow-catch.png)
-<!-- IMAGE_PROMPT: Technical 3-frame underwater side-and-front biomechanical sequence showing Early Vertical Forearm (EVF): Frame 1 Glide at 15cm depth; Frame 2 Wrist hinge & high elbow staying near surface while forearm drops to vertical (110 deg elbow angle) like reaching over a barrel; Frame 3 Vertical forearm-hand paddle pushing water straight back; paired with a red inset showing Dropped Elbow error. -->
+<!-- IMAGE_PROMPT: Technical 3-frame underwater side-and-front biomechanical sequence showing Early Vertical Forearm (EVF): Frame 1 Glide at 15cm depth; Frame 2 Wrist hinge & high elbow staying near surface while forearm drops to vertical (110 deg elbow angle) like reaching over a barrel; Frame 3 Vertical forearm-hand paddle pushing water straight back; paired with a red inset showing Dropped Elbow error. -- 
 
 ### Mẹo Nâng Cao (Advanced Tips)
 - **EVF không đòi hỏi tay phải gập 90° cứng nhắc**: Tùy độ dài cánh tay và độ linh hoạt vai, góc khuỷu tối ưu dao động từ **`100°` đến `125°`**. Điều quan trọng nhất không phải con số tuyệt đối, mà là **cẳng tay dựng càng sớm càng tốt và khuỷu luôn cao hơn cổ tay**.
@@ -91,7 +91,7 @@ EVF biến nước từ một chất lỏng "trơn tuột" thành một điểm 
 - **Điểm khớp cần trích xuất (Keypoints):** `shoulder`, `elbow`, `wrist`, `middle_finger_tip`.
 - **Ngưỡng phát hiện lỗi tự động:**
   - **Đạt chuẩn:** Tại thời điểm bàn tay đi ngang qua mặt phẳng vai (`wrist_x ≈ shoulder_x`), góc khuỷu `∠shoulder–elbow–wrist` nằm trong **`100–125°`**; góc nghiêng cẳng tay so với phương thẳng đứng $\beta \le 20°$; `elbow_y` cao hơn `wrist_y` tối thiểu `20–30 cm`.
-  - **Cảnh báo lỗi:** `elbow_x` tụt về phía sau `wrist_x` trong nửa đầu pha Catch (**Dropped Elbow**); góc khuỷu `> 155°` khi tay đi qua dưới vai (**Straight-Arm Pull**).
+  - **Cảnh báo lỗi:** `elbow_x` tụt về phía sau `wrist_x` trong nửa đầu pha Catch (**Dropped Elbow**); góc khuỷu `  155°` khi tay đi qua dưới vai (**Straight-Arm Pull**).
 
 ---
 
@@ -118,7 +118,7 @@ EVF biến nước từ một chất lỏng "trơn tuột" thành một điểm 
 | Chỉ số (Metric) | Người mới | Trung cấp | Nâng cao (`< 1:30/100m`) |
 | :--- | :---: | :---: | :---: |
 | **Góc khuỷu tại giữa pha Catch (EVF)** | `150–175°` | `125–140°` | `100–120°` |
-| **Góc nghiêng cẳng tay so với phương thẳng đứng ($\beta$)** | `> 45°` | `25–40°` | `< 18°` |
+| **Góc nghiêng cẳng tay so với phương thẳng đứng ($\beta$)** | `  45°` | `25–40°` | `< 18°` |
 | **Chênh lệch độ cao Khuỷu – Cổ tay tại Catch** | `< 10 cm` | `15–22 cm` | `25–35 cm` |
 | **Mức giảm Stroke Count (Fist → Open Hand / 25m)** | `0–1 sải` | `1–2 sải` | `2–4 sải` (bám nước cực tốt) |
 

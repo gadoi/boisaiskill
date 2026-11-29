@@ -5,7 +5,7 @@ aliases: ["Kích Hoạt Core & Liên Kết Hông", "core-engagement"]
 
 # Kích Hoạt Core & Liên Kết Hông–Vai (*Core Engagement*)
 
-> **Thuộc phần:** `05-core/` | **Trình độ:** Cơ bản → Nâng cao | **Thời gian đọc:** ~11 phút
+  **Thuộc phần:** `05-core/` | **Trình độ:** Cơ bản → Nâng cao | **Thời gian đọc:** ~11 phút
 
 ## Tổng Quan (Overview)
 Bạn không thể bắn một khẩu đại bác từ một chiếc xuồng cao su mềm nhũn. Trong bơi sải, **Core (nhóm cơ lõi)** chính là "bệ phóng cứng vững" kết nối phần thân trên (vai–cánh tay) với phần thân dưới (hông–chân). Khi Core được kích hoạt đúng mức (`20–30%` lực), nó ngăn võng lưng dưới, triệt tiêu hoàn toàn hiện tượng lắc hông (*fishtailing*) và truyền trọn vẹn mô-men xoắn từ hông lên cánh tay mà không bị rò rỉ năng lượng.
@@ -38,16 +38,16 @@ Xét thân người như một dầm đàn hồi chịu tác dụng của lực 
 - Khi cơ bụng ngang (TVA) và cơ chéo bụng siết nhẹ đồng bộ (*Bracing*), độ cứng chống uốn của thân người tăng lên gấp nhiều lần, chuyển hóa toàn bộ $F_{\text{pull}}$ thành gia tốc tiến thẳng về trước ($a_x$).
 
 ### Cơ Sinh Học (Biomechanics)
-- **Mức kích hoạt tối ưu (`20–30% MVC`)**: Nghiên cứu cơ sinh học cột sống (McGill, *Ultimate Back Fitness and Performance*) chỉ ra rằng chỉ cần kích hoạt `20–30%` lực co tối đa của TVA và Obliques đã đủ để tạo ra `> 85%` độ ổn định cột sống, trong khi vẫn để cơ hoành (*Diaphragm*) co giãn thoải mái cho hô hấp hiếu khí.
+- **Mức kích hoạt tối ưu (`20–30% MVC`)**: Nghiên cứu cơ sinh học cột sống (McGill, *Ultimate Back Fitness and Performance*) chỉ ra rằng chỉ cần kích hoạt `20–30%` lực co tối đa của TVA và Obliques đã đủ để tạo ra `  85%` độ ổn định cột sống, trong khi vẫn để cơ hoành (*Diaphragm*) co giãn thoải mái cho hô hấp hiếu khí.
 - **Vị trí xương chậu trung tính**: Siết nhẹ cơ bụng dưới kết hợp siết nhẹ cơ mông (khoảng 15–20%) đưa xương chậu về trung tính, kéo dài thắt lưng và tự động nâng đùi lên thêm `5–10 cm` sát mặt nước.
 
 ```mermaid
 flowchart TD
-    A["Lực kéo lệch tâm ở vai<br/>(Tạo mô-men bẻ ngang τ_yaw)"] --> B{"Trạng thái Core?"}
-    B -->|"Core kích hoạt 20–30%<br/>(TVA + Obliques + Glutes)"| C["Khóa trục thân như ống thép<br/>Chống võng lưng & chống lắc ngang"]
-    C --> D["100% lực kéo chuyển thành<br/>Gia tốc tiến thẳng (ax)"]
-    B -->|"Core thả lỏng (0%)"| E["Rò rỉ năng lượng ở thắt lưng<br/>Võng lưng + Hông vẫy ngang"]
-    E --> F["Tăng Form Drag 20–35%<br/>Đau mỏi thắt lưng & Chìm chân"]
+    A["Lực kéo lệch tâm ở vai<br/ (Tạo mô-men bẻ ngang τ_yaw)"] --  B{"Trạng thái Core?"}
+    B -- |"Core kích hoạt 20–30%<br/ (TVA + Obliques + Glutes)"| C["Khóa trục thân như ống thép<br/ Chống võng lưng & chống lắc ngang"]
+    C --  D["100% lực kéo chuyển thành<br/ Gia tốc tiến thẳng (ax)"]
+    B -- |"Core thả lỏng (0%)"| E["Rò rỉ năng lượng ở thắt lưng<br/ Võng lưng + Hông vẫy ngang"]
+    E --  F["Tăng Form Drag 20–35%<br/ Đau mỏi thắt lưng & Chìm chân"]
 ```
 
 ---
@@ -66,7 +66,7 @@ Khi Core hoạt động liên tục như một "khớp nối cứng thông minh"
 4. **Liên kết mông nhẹ**: Cảm nhận cơ mông hơi căng nhẹ giúp hai đùi khép gọn trong "đường ống" bề rộng vai.
 
 ![Minh họa hình trụ cơ lõi 360 độ chống võng lưng và chống lắc ngang trong bơi sải](../images/05-core-engagement-cylinder.png)
-<!-- IMAGE_PROMPT: Anatomical sports science illustration of a freestyle swimmer in underwater side-oblique view highlighting the 360-degree core cylinder (Transverse Abdominis, Obliques, Glutes) keeping the lumbar spine flat and resisting yaw torque during the underwater pull phase. -->
+<!-- IMAGE_PROMPT: Anatomical sports science illustration of a freestyle swimmer in underwater side-oblique view highlighting the 360-degree core cylinder (Transverse Abdominis, Obliques, Glutes) keeping the lumbar spine flat and resisting yaw torque during the underwater pull phase. -- 
 
 ### Mẹo Nâng Cao (Advanced Tips)
 - **Bài kiểm tra "Bơi không phao, buộc cổ chân" (Ankle Band Swim)**: Nếu bạn buộc một sợi dây cao su nhẹ quanh hai cổ chân (không được đập chân) mà vẫn bơi được `25m` không chìm hẳn hông, Core của bạn đã đạt chuẩn nâng cao. Đây là công cụ phản hồi trung thực nhất thế giới về sức mạnh Core trong nước!
@@ -91,7 +91,7 @@ Khi Core hoạt động liên tục như một "khớp nối cứng thông minh"
 - **Điểm khớp cần trích xuất (Keypoints):** `shoulder`, `mid_torso`, `hip`, `knee`, `ankle`.
 - **Ngưỡng phát hiện lỗi tự động:**
   - **Đạt chuẩn:** Góc `shoulder–mid_torso–hip` duy trì `172–180°`; biên độ lắc ngang của điểm `hip` so với đường trục bơi `< 8 cm`.
-  - **Cảnh báo lỗi:** Góc `shoulder–mid_torso–hip < 165°` hướng võng xuống đáy (Banana Back); `hip` lắc ngang `> 15 cm` đồng pha với tay kéo.
+  - **Cảnh báo lỗi:** Góc `shoulder–mid_torso–hip < 165°` hướng võng xuống đáy (Banana Back); `hip` lắc ngang `  15 cm` đồng pha với tay kéo.
 
 ---
 
@@ -118,7 +118,7 @@ Khi Core hoạt động liên tục như một "khớp nối cứng thông minh"
 | Chỉ số (Metric) | Người mới | Trung cấp | Nâng cao (`< 1:30/100m`) |
 | :--- | :---: | :---: | :---: |
 | **Độ thẳng cột sống thắt lưng dưới nước** | `< 162°` (võng) | `165–172°` | `174–180°` |
-| **Biên độ lắc ngang hông (Overhead View)** | `> 18 cm` | `10–15 cm` | `< 8 cm` |
+| **Biên độ lắc ngang hông (Overhead View)** | `  18 cm` | `10–15 cm` | `< 8 cm` |
 | **Giữ Side Plank chuẩn form mỗi bên (Dryland)** | `< 30 giây` | `45–60 giây` | `75–90+ giây` |
 | **Bơi 25m với dây buộc cổ chân (không phao)** | Chưa đạt | Đạt 25m mệt | Đạt 4 × 25m ổn định, giữ phẳng thân |
 

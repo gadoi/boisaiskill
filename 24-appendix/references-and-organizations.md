@@ -22,17 +22,30 @@ aliases: ["Tài Liệu Tham Khảo & Tổ Chức Chuẩn Quốc Tế", "referenc
 
 ---
 
-## 2. Sách Chuyên Khảo Kinh Điển (Core Textbooks)
+## 2. Sách Chuyên Khảo Kinh Điển (Core Textbooks — Tích Hợp Kho 12 Cuốn Sách Thực Chiến)
 
-1. **Maglischo, E. W. (2003).** *Swimming Fastest*. Human Kinetics. — *Cuốn "kinh thánh" cơ sinh học, thủy động lực học và sinh lý học bơi lội toàn diện nhất.*
-2. **Olbrecht, J. (2000).** *The Science of Winning: Planning, Periodizing and Optimizing Swim Training*. F&G Partners. — *Nền tảng khoa học về phân kỳ giáo án, ngưỡng Lactate và dung tích hiếu khí/kỵ khí.*
-3. **Newsome, P., & Young, A. (2012).** *Swim Smooth: The Complete Coaching System for Swimmers and Triathletes*. Wiley. — *Hệ thống thực chiến số 1 cho người bơi phong trào, Masters và Triathlete.*
-4. **Laughlin, T., & Delves, J. (2004).** *Total Immersion: The Revolutionary Way to Swim Better, Faster, and Easier*. Fireside.
-5. **McLeod, I. (2010).** *Swimming Anatomy*. Human Kinetics. — *Giải phẫu chức năng các nhóm cơ lõi, cơ xô, chóp xoay vai và bài tập Dryland chuyên biệt.*
-6. **Mujika, I. (2009).** *Tapering and Peaking for Optimal Performance*. Human Kinetics. — *Khoa học về Taper giảm tải siêu bù trừ đỉnh phong.*
-7. **McGill, S. M. (2015).** *Ultimate Back Fitness and Performance*. Backfitpro. — *Chuẩn khoa học về Core chức năng chống duỗi & chống xoay bảo vệ cột sống.*
-8. **Starrett, K., & Cordoza, G. (2015).** *Becoming a Supple Leopard*. Victory Belt Publishing. — *Hệ thống Mobility chủ động cho cột sống ngực, vai và cổ chân.*
-9. **Vogel, S. (1994).** *Life in Moving Fluids: The Physical Biology of Flow*. Princeton University Press. — *Vật lý chất lưu nền tảng.*
+### Nhóm A — Khoa Học Hơi Thở, Vận Hành Oxy & Cơ Hô Hấp
+1. **McKeown, P. (2015).** *The Oxygen Advantage*. William Morrow. — *Hiệu ứng Bohr, BOLT Score, tối ưu $CO_2$ & thở mũi.*
+2. **Nestor, J. (2020).** *Breath: The New Science of a Lost Art*. Riverhead Books. — *Khoa học thở chậm–sâu & Nitric Oxide.*
+3. **McConnell, A. (2011).** *Breathe Strong, Perform Better*. Human Kinetics. — *Phản xạ "cướp máu" Metaboreflex & luyện khỏe cơ hoành.*
+4. **McConnell, A. (2013).** *Respiratory Muscle Training: Theory and Practice*. Churchill Livingstone. — *Sinh lý chuyên sâu cơ hô hấp trong bơi lội.*
+5. **Vranich, B. (2020).** *Breathing for Warriors*. St. Martin's Essentials. — *Thở cơ hoành 360° & hồi phục nhịp tim nhanh.*
+6. **Gracie, R., & Maguire, P. (2021).** *Breathe: A Life in Flow*. Dey Street Books. — *Kiểm soát tâm trí & hơi thở dưới áp lực.*
+
+### Nhóm B — Bơi Lội Hiện Đại, Giải Phẫu & Sinh Tồn Dưới Nước
+7. **Riewald, S., & Rodeo, S. (2015).** *Science of Swimming Faster*. Human Kinetics (USA Swimming). — *Khoa học bơi lội toàn diện nhất.*
+8. **Newsome, P., & Young, A. (2012).** *Swim Smooth: The Complete Coaching System for Swimmers and Triathletes*. Wiley. — *6 Swim Types, CSS, Tempo Trainer.*
+9. **Ksebati, F. (2020).** *Swim Like A Pro: How to Swim Faster & Smarter*. — *Hướng dẫn thực chiến & quản trị dữ liệu bơi hiện đại.*
+10. **McLeod, I. (2010).** *Swimming Anatomy*. Human Kinetics. — *Giải phẫu chức năng cơ lõi, cơ xô, chóp xoay vai & Dryland.*
+11. **Laughlin, T. (2004 / 2010).** *Total Immersion* & *Triathlon Swimming Made Easy*. Fireside. — *Cân bằng nổi & bơi đường dài nhẹ nhàng.*
+12. **Fury, S. (2016).** *Survival Swimming*. SF Nonfiction Books. — *Kỹ năng sinh tồn, thả lỏng tiết kiệm oxy trong nước sâu.*
+13. **Maglischo, E. W. (2003).** *Swimming Fastest*. Human Kinetics.
+14. **Olbrecht, J. (2000).** *The Science of Winning*. F&G Partners.
+15. **Mujika, I. (2009).** *Tapering and Peaking for Optimal Performance*. Human Kinetics.
+16. **McGill, S. M. (2015).** *Ultimate Back Fitness and Performance*. Backfitpro.
+17. **Starrett, K., & Cordoza, G. (2015).** *Becoming a Supple Leopard*. Victory Belt Publishing.
+
+*(Xem bản tóm tắt & lộ trình đọc chi tiết 12 cuốn sách tại [Thư Viện 12 Cuốn Sách Bơi & Hơi Thở](../books/swimming-and-breathing-library.md)).*
 
 ---
 

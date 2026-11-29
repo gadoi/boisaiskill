@@ -5,7 +5,7 @@ aliases: ["Pose Detection & Đo Góc Khớp Dưới Nước", "pose-and-joint-an
 
 # Pose Detection & Đo Góc Khớp Dưới Nước (*Pose & Joint Angle Analysis*)
 
-> **Thuộc phần:** `20-ai-analysis/` | **Trình độ:** Trung cấp → Nâng cao | **Thời gian đọc:** ~12 phút
+  **Thuộc phần:** `20-ai-analysis/` | **Trình độ:** Trung cấp → Nâng cao | **Thời gian đọc:** ~12 phút
 
 ## Tổng Quan (Overview)
 Mắt thường trên bờ hồ chỉ bắt được khoảng 20–30% sai lệch cơ sinh học vì cơ thể người bơi di chuyển nhanh và bị khúc xạ bởi mặt nước. **Computer Vision Pose Estimation (Nhận diện khung xương AI)** biến một chiếc điện thoại thông thường hoặc Action Cam (`60–120 fps`) thành một **phòng thí nghiệm cơ sinh học di động**: tự động trích xuất tọa độ các khớp vai, khuỷu, cổ tay, hông, gối, cổ chân trên từng khung hình và tính chính xác từng độ của góc **EVF**, góc **nghiêng thân**, góc **xoay trục** và góc **duỗi cổ chân**.
@@ -38,20 +38,20 @@ Thách thức vật lý đặc thù của **Thị giác máy tính dưới nư�
 
 | Chỉ số Góc Khớp | 3 Điểm Keypoints | Góc Quay Yêu Cầu | Ngưỡng Đạt Chuẩn (`< 1:30/100m`) | Cảnh Báo Lỗi |
 | :--- | :--- | :---: | :---: | :--- |
-| **1. Góc khuỷu EVF ($\theta_{\text{EVF}}$)** | `shoulder – elbow – wrist` | Side + Front Underwater | **`100–120°`** (tại giữa Catch) | `> 145°` (Sụp khuỷu / Kéo thẳng tay) |
-| **2. Góc nghiêng thân ($\theta_{\text{body}}$)** | `shoulder – ankle` vs phương ngang | Side Underwater | **`0–5°`** | `> 12°` (Chìm hông nặng) |
-| **3. Góc xoay vai/hông ($\theta_{\text{roll}}$)** | `L_shoulder – R_shoulder` vs ngang | Front Underwater | **`30–45°`** (lệch trái–phải `< 8°`) | `< 15°` (Phẳng) hoặc `> 60°` (Xoay lố) |
+| **1. Góc khuỷu EVF ($\theta_{\text{EVF}}$)** | `shoulder – elbow – wrist` | Side + Front Underwater | **`100–120°`** (tại giữa Catch) | `  145°` (Sụp khuỷu / Kéo thẳng tay) |
+| **2. Góc nghiêng thân ($\theta_{\text{body}}$)** | `shoulder – ankle` vs phương ngang | Side Underwater | **`0–5°`** | `  12°` (Chìm hông nặng) |
+| **3. Góc xoay vai/hông ($\theta_{\text{roll}}$)** | `L_shoulder – R_shoulder` vs ngang | Front Underwater | **`30–45°`** (lệch trái–phải `< 8°`) | `< 15°` (Phẳng) hoặc `  60°` (Xoay lố) |
 | **4. Góc cổ trung tính ($\theta_{\text{neck}}$)** | `ear – shoulder – hip` | Side Underwater | **`170–180°`** | `< 155°` (Ngẩng đầu nhìn trước) |
 | **5. Góc gập gối Kick ($\theta_{\text{knee}}$)** | `hip – knee – ankle` | Side Underwater | **`150–165°`** | `< 130°` (Đạp xe bằng gối) |
 | **6. Góc duỗi cổ chân ($\theta_{\text{ankle}}$)** | `knee – ankle – toe_tip` | Side Underwater | **`165–185°`** | `< 140°` (Cổ chân cứng phanh nước) |
 
 ```mermaid
 flowchart LR
-    A["Video 60–120 fps<br/>(Camera chìm dưới nước)"] --> B["CLAHE Color Balance<br/>(Khử xanh & tăng tương phản)"]
-    B --> C["Pose Model<br/>(RTMPose / YOLOv8-Pose<br/>17–33 Keypoints)"]
-    C --> D["Butterworth Filter<br/>+ Nội suy khung bị bọt che"]
-    D --> E["Tính 6 Góc Khớp<br/>(EVF, Body, Roll, Neck,<br/>Knee, Ankle)"]
-    E --> F["Rule Engine → Báo cáo Lỗi<br/>& Tự động kê đơn Drill"]
+    A["Video 60–120 fps<br/ (Camera chìm dưới nước)"] --  B["CLAHE Color Balance<br/ (Khử xanh & tăng tương phản)"]
+    B --  C["Pose Model<br/ (RTMPose / YOLOv8-Pose<br/ 17–33 Keypoints)"]
+    C --  D["Butterworth Filter<br/ + Nội suy khung bị bọt che"]
+    D --  E["Tính 6 Góc Khớp<br/ (EVF, Body, Roll, Neck,<br/ Knee, Ankle)"]
+    E --  F["Rule Engine → Báo cáo Lỗi<br/ & Tự động kê đơn Drill"]
 ```
 
 ---
@@ -62,12 +62,12 @@ Thay vì phải thuê phòng lab trị giá hàng chục nghìn USD, ngày nay b
 
 ### Hướng Dẫn Từng Bước & Cảm Giác Nước (Step-by-Step & Water Cues)
 1. **Bước 1 — Quay đúng góc vuông góc `90°` với làn bơi**: Camera di chuyển song song dọc làn bơi (hoặc đặt cố định giữa bể quay đoạn `5–15 m`) để tránh sai số phối cảnh.
-2. **Bước 2 — Đảm bảo độ sáng và trang phục tương phản**: Mặc đồ bơi màu tối (đen/xanh đậm) trên nền gạch bể sáng để mô hình AI nhận diện chính xác khớp hông, vai và khuỷu với `confidence > 0.85`.
+2. **Bước 2 — Đảm bảo độ sáng và trang phục tương phản**: Mặc đồ bơi màu tối (đen/xanh đậm) trên nền gạch bể sáng để mô hình AI nhận diện chính xác khớp hông, vai và khuỷu với `confidence   0.85`.
 3. **Bước 3 — Chạy trích xuất khung xương & xuất đồ thị góc theo thời gian**: Vẽ đồ thị góc $\theta_{\text{EVF}}(t)$ và $\theta_{\text{body}}(t)$ qua 3 chu kỳ sải liên tiếp để lấy giá trị trung bình ổn định.
 4. **Bước 4 — Đọc báo cáo theo thứ tự ưu tiên**: Luôn sửa lỗi **Body Angle ($\theta_{\text{body}}$)** và **Neck Angle** trước → tiếp theo là **Roll Angle** → sau đó mới tinh chỉnh **EVF Angle** và **Ankle/Knee Angle**.
 
 ![Minh họa khung xương AI Pose Detection 17 keypoints đo góc khuỷu EVF và góc trục thân dưới nước](../images/20-ai-pose-keypoints.png)
-<!-- IMAGE_PROMPT: Technical computer vision overlay diagram on a clean underwater side view of a freestyle swimmer showing glowing cyan skeleton keypoints (ear, shoulder, elbow, wrist, hip, knee, ankle, toe), with crisp geometric angle arcs labeled "EVF: 112 deg", "Body Tilt: 3.5 deg", "Knee: 158 deg", "Ankle: 174 deg" and a sleek minimal telemetry HUD bar. -->
+<!-- IMAGE_PROMPT: Technical computer vision overlay diagram on a clean underwater side view of a freestyle swimmer showing glowing cyan skeleton keypoints (ear, shoulder, elbow, wrist, hip, knee, ankle, toe), with crisp geometric angle arcs labeled "EVF: 112 deg", "Body Tilt: 3.5 deg", "Knee: 158 deg", "Ankle: 174 deg" and a sleek minimal telemetry HUD bar. -- 
 
 ### Mẹo Nâng Cao (Advanced Tips)
 - **Ví dụ cấu trúc tính góc khớp nhanh (Pseudocode Python chuẩn xác):**
@@ -80,7 +80,7 @@ Thay vì phải thuê phòng lab trị giá hàng chục nghìn USD, ngày nay b
       cos_val = np.dot(ba, bc) / (np.linalg.norm(ba) * np.linalg.norm(bc) + 1e-8)
       return float(np.degrees(np.arccos(np.clip(cos_val, -1.0, 1.0))))
   ```
-- **Dùng mốc dán màu phản quang (Color Markers) khi tự quay nghiên cứu**: Dán băng keo thể thao màu neon lên khớp vai, khuỷu, cổ tay và hông giúp độ chính xác tracking dưới nước tăng từ `~85%` lên **`> 97%`** ngay cả trong điều kiện ánh sáng bể trong nhà!
+- **Dùng mốc dán màu phản quang (Color Markers) khi tự quay nghiên cứu**: Dán băng keo thể thao màu neon lên khớp vai, khuỷu, cổ tay và hông giúp độ chính xác tracking dưới nước tăng từ `~85%` lên **`  97%`** ngay cả trong điều kiện ánh sáng bể trong nhà!
 
 ---
 
@@ -122,7 +122,7 @@ Thay vì phải thuê phòng lab trị giá hàng chục nghìn USD, ngày nay b
 | Chỉ số hệ thống AI | Mức Cơ bản (Phone + App) | Mức Chuyên nghiệp (Fine-tuned CV) |
 | :--- | :---: | :---: |
 | **Tốc độ khung hình đầu vào** | `60 fps` (1080p) | `120–240 fps` (Sync 2–3 góc) |
-| **Độ tin cậy Keypoints trung bình** | `> 0.75` | `> 0.90` |
+| **Độ tin cậy Keypoints trung bình** | `  0.75` | `  0.90` |
 | **Sai số đo góc khuỷu EVF (MAE)** | `± 5–7°` | `± 2–3°` |
 
 ---

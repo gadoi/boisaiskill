@@ -19,11 +19,11 @@ Nước có mật độ xấp xỉ **800 lần không khí** ($\rho \approx 1000
 ## Lý Thuyết (Theory)
 Trong mọi chuyển động bơi sải ở vận tốc trung bình không đổi ($v = \text{const}$), cơ thể người bơi tuân theo **Định luật II Newton**:
 
-$$\sum F = F_{\text{propulsion}} - F_{\text{drag}} = m \cdot a$$
+> **Nguyên lý cân bằng:** Tốc độ tiến tới phụ thuộc hoàn toàn vào chênh lệch giữa **Lực đẩy** và **Lực cản nước**.
 
 Khi bơi đều ($a = 0$), lực đẩy trung bình phải bằng đúng lực cản trung bình:
 
-$$F_{\text{propulsion}} = F_{\text{drag}}$$
+> **Khi bơi đều:** Lực đẩy bạn tạo ra chỉ cần vừa bằng đúng lực cản nước — giảm lực cản đồng nghĩa lập tức giảm sức tay cần bỏ ra!
 
 Từ phương trình này nảy sinh **2 chiến lược duy nhất để tăng vận tốc bơi**:
 1. **Tăng $F_{\text{propulsion}}$**: Tăng lực đẩy của tay và chân (tốn năng lượng sinh học, nhanh chạm trần VO2max và dễ quá tải khớp vai).
@@ -31,7 +31,7 @@ Từ phương trình này nảy sinh **2 chiến lược duy nhất để tăng 
 
 Vì **Định luật III Newton** (*Mọi tác dụng đều có phản lực cùng độ lớn, ngược chiều*), nước không phải là điểm tựa rắn như mặt đường khi chạy bộ. Khi bạn đẩy một khối nước có khối lượng $m_w$ ra sau với vận tốc tương đối $\Delta v_w$, cơ thể bạn nhận được xung lượng tiến tới:
 
-$$F_{\text{propulsion}} = \frac{\Delta p}{\Delta t} = \dot{m}_w \cdot \Delta v_w$$
+> **Nguyên lý khối nước:** Lực đẩy càng mạnh khi bạn **ôm được một khối nước lớn và đẩy ra sau ổn định**, thay vì quạt nhanh một lượng nước nhỏ gây trượt nước.
 
 Điều này chứng minh: **ôm được một khối nước lớn ($\dot{m}_w$ lớn) và đẩy đi ổn định** luôn hiệu quả hơn nhiều so với việc quạt nhanh một lượng nước nhỏ ($\Delta v_w$ lớn gây trượt nước và tạo bọt).
 
@@ -41,7 +41,7 @@ $$F_{\text{propulsion}} = \frac{\Delta p}{\Delta t} = \dot{m}_w \cdot \Delta v_w
 ### Vật Lý & Thủy Động Lực Học (Physics & Hydrodynamics)
 Lực cản tổng trong nước tuân theo phương trình thủy động lực học cơ bản:
 
-$$F_d = \frac{1}{2} \rho v^2 C_d A$$
+> **Quy luật lực cản:** Lực cản tăng theo **bình phương tốc độ** (bơi nhanh gấp đôi → lực cản tăng gấp 4 lần) và tỷ lệ trực tiếp với **độ rộng chắn nước của thân người**.
 
 Trong đó:
 - $\rho \approx 1000\text{ kg/m}^3$: Khối lượng riêng của nước ngọt.
@@ -51,17 +51,17 @@ Trong đó:
 
 Công suất cơ học cần thiết để duy trì vận tốc $v$ là:
 
-$$P = F_d \cdot v = \frac{1}{2} \rho C_d A v^3$$
+> **Quy luật sức lực (lập phương tốc độ):** Công suất cơ thể phải bỏ ra tăng theo **lập phương tốc độ** (bơi nhanh gấp đôi → tốn sức gấp 8 lần!).
 
 **Hệ quả thực chiến của hàm lập phương ($v^3$):**
 - **Ví dụ thực tế (Bể 25m):** Để cải thiện tốc độ từ `1:45/100m` ($v_1 \approx 0.95\text{ m/s}$) lên `1:28/100m` ($v_2 \approx 1.14\text{ m/s}$ — tăng **20%** vận tốc), nếu giữ nguyên tư thế (không giảm $C_d \cdot A$), công suất cơ bắp cần tạo ra phải tăng:
-  $$\left(\frac{1.14}{0.95}\right)^3 = 1.2^3 = 1.728 \quad (+72.8\% \text{ công suất!})$$
+  > **Con số thực tế:** Chỉ cần tăng **20% tốc độ** mà giữ nguyên tư thế cũ, cơ thể phải bỏ ra thêm tới **+73% sức lực**!
 - Ngược lại, nếu bạn cải thiện tư thế để giảm $C_d \cdot A$ xuống **25%** (nhờ nâng hông, giữ đầu thẳng, không đá kéo), bạn chỉ cần tăng công suất thêm ~30% là đã đạt tốc độ `1:28/100m` với cảm giác tay nhẹ hơn hẳn.
 
 ### Cơ Sinh Học (Biomechanics)
 Trong nước, hiệu suất đẩy (*Propelling Efficiency — $\eta_p$*) được định nghĩa là tỷ số giữa công có ích đẩy cơ thể tiến tới và tổng công cơ học bỏ ra:
 
-$$\eta_p = \frac{v_{\text{body}}}{v_{\text{body}} + v_{\text{slip}}}$$
+> **Hiệu suất bám nước:** Bàn tay càng ít bị trượt lùi trong nước, tỷ lệ năng lượng biến thành tốc độ tiến tới càng cao (đạt `55–70%` khi dựng cẳng tay EVF chuẩn).
 
 Khi bạn kéo tay quá nhanh với bàn tay hở hoặc khuỷu tay sụp (*Dropped Elbow*), vận tốc trượt của nước ($v_{\text{slip}}$) tăng vọt, kéo hiệu suất $\eta_p$ xuống dưới `0.40`. Ngược lại, khi dựng cẳng tay sớm (**EVF**) và truyền lực từ hông–core, tay trở thành một "mỏ neo" ít trượt ($v_{\text{slip}}$ nhỏ), nâng $\eta_p$ lên `0.55–0.70`.
 

@@ -5,7 +5,7 @@ aliases: ["Pha Kéo", "pull-and-push-phase"]
 
 # Pha Kéo (*Pull*) & Pha Đẩy Kết Thúc (*Push / Finish*)
 
-> **Thuộc phần:** `10-pull/` | **Trình độ:** Cơ bản → Nâng cao | **Thời gian đọc:** ~12 phút
+  **Thuộc phần:** `10-pull/` | **Trình độ:** Cơ bản → Nâng cao | **Thời gian đọc:** ~12 phút
 
 ## Tổng Quan (Overview)
 Nếu **Catch (EVF)** là khoảnh khắc bạn cắm chắc chiếc mái chèo xuống dòng nước, thì **Pull (Pha kéo)** và **Push (Pha đẩy kết thúc)** chính là giai đoạn **giải phóng toàn bộ công suất động cơ thân–cơ xô** để phóng cơ thể lao vút về phía trước. Điều làm nên đẳng cấp của người bơi `< 1:30/100m` là **tăng tốc mượt mà xuyên suốt từ dưới ngực ra sau đùi** — tuyệt đối không bỏ phí 30% quãng đẩy cuối cùng ở ngang hông.
@@ -35,7 +35,7 @@ Hành trình tạo lực dưới nước sau khi dựng EVF gồm **2 pha nối 
 Tại sao **tăng tốc về cuối pha Push** lại bắt buộc về mặt vật lý?
 - Theo nguyên lý động lượng trong [Lực Đẩy & Lực Nâng](../03-hydrodynamics/propulsion-and-lift.md), lực đẩy sinh ra tỷ lệ với bình phương hiệu vận tốc giữa bàn tay và dòng nước xung quanh:
   $$F_{\text{push}} \propto (v_{\text{hand}} - v_{\text{water}})^2$$
-- Đến pha Push, khối nước xung quanh tay đã bắt đầu di chuyển ngược về sau cùng tay bạn ($v_{\text{water}} > 0$). Nếu bạn giữ nguyên tốc độ kéo tay hoặc giảm tốc độ ở cuối pha, hiệu $(v_{\text{hand}} - v_{\text{water}}) \to 0$ và lực đẩy biến mất hoàn toàn!
+- Đến pha Push, khối nước xung quanh tay đã bắt đầu di chuyển ngược về sau cùng tay bạn ($v_{\text{water}}   0$). Nếu bạn giữ nguyên tốc độ kéo tay hoặc giảm tốc độ ở cuối pha, hiệu $(v_{\text{hand}} - v_{\text{water}}) \to 0$ và lực đẩy biến mất hoàn toàn!
 - Do đó, bàn tay **bắt buộc phải tăng tốc đạt vận tốc cực đại ở 30% cuối cùng** (giai đoạn đẩy ngang hông) để tiếp tục truyền xung lượng và tách vòng xoáy (*Vortex Shedding*) đẩy thân người vọt tới.
 
 ### Cơ Sinh Học (Biomechanics)
@@ -46,9 +46,9 @@ Sự phối hợp chuyển giao nhóm cơ hoàn hảo dọc pha Pull–Push:
 
 ```mermaid
 flowchart LR
-    A["Đỉnh EVF (Trước vai)<br/>Cẳng tay thẳng đứng"] --> B["Mid-Pull (Dưới vai → Ngực)<br/>Cơ Xô + Cơ Ngực + Xoay Hông<br/>Góc khuỷu 95–115°"]
-    B --> C["Push / Finish (Rốn → Mép đùi)<br/>Cơ Tam Đầu (Triceps) tăng tốc MAX<br/>Góc khuỷu mở 110° → 160°"]
-    C --> D["Release sạch ngang đùi<br/>Lòng bàn tay hướng vào đùi<br/>Chuyển ngay sang Recovery thả lỏng"]
+    A["Đỉnh EVF (Trước vai)<br/ Cẳng tay thẳng đứng"] --  B["Mid-Pull (Dưới vai → Ngực)<br/ Cơ Xô + Cơ Ngực + Xoay Hông<br/ Góc khuỷu 95–115°"]
+    B --  C["Push / Finish (Rốn → Mép đùi)<br/ Cơ Tam Đầu (Triceps) tăng tốc MAX<br/ Góc khuỷu mở 110° → 160°"]
+    C --  D["Release sạch ngang đùi<br/ Lòng bàn tay hướng vào đùi<br/ Chuyển ngay sang Recovery thả lỏng"]
 ```
 
 ---
@@ -66,7 +66,7 @@ Rất nhiều người bơi phong trào bỏ phí đúng **30% mạnh nhất c�
 4. **Cắt nước bằng cạnh tay**: Ngay sau khi quẹt qua đùi, xoay nhẹ lòng bàn tay hướng vào trong đùi để rút tay lên như rút thanh kiếm khỏi vỏ, không múc nước hất lên trên.
 
 ![Sơ đồ hành trình pha Pull và pha Push tăng tốc tới mép đùi](../images/10-pull-push-acceleration.png)
-<!-- IMAGE_PROMPT: Technical underwater side profile of a freestyle swimmer illustrating the Pull-to-Push underwater phase with color-coded hand velocity trail: blue (slow EVF catch), yellow (medium mid-pull driven by lats), orange-red (maximum acceleration push driven by triceps finishing at upper thigh with thumb-to-thigh cue and clean pinkie-first release). -->
+<!-- IMAGE_PROMPT: Technical underwater side profile of a freestyle swimmer illustrating the Pull-to-Push underwater phase with color-coded hand velocity trail: blue (slow EVF catch), yellow (medium mid-pull driven by lats), orange-red (maximum acceleration push driven by triceps finishing at upper thigh with thumb-to-thigh cue and clean pinkie-first release). -- 
 
 ### Mẹo Nâng Cao (Advanced Tips)
 - **Đừng đẩy nước hướng lên trời ở cuối pha Push**: Nếu bạn hất lòng bàn tay hướng lên mặt nước khi kết thúc, phản lực theo định luật III Newton sẽ **ép hông bạn chìm xuống đáy**. Luôn hướng lòng bàn tay thẳng về phía tường phía sau cho đến sát mép đùi rồi xoay cạnh bàn tay rút lên.
@@ -93,7 +93,7 @@ Rất nhiều người bơi phong trào bỏ phí đúng **30% mạnh nhất c�
 - **Điểm khớp cần trích xuất (Keypoints):** `shoulder`, `elbow`, `wrist`, `hip`, `mid_thigh`.
 - **Ngưỡng phát hiện lỗi tự động:**
   - **Đạt chuẩn:** Bàn tay đạt vận tốc cực đại trong đoạn `hip_x → mid_thigh_x`; tọa độ điểm rời nước `release_wrist_x` nằm sau khớp hông (`hip_x`); góc khuỷu tại điểm rời nước `150–170°`.
-  - **Cảnh báo lỗi:** `release_wrist_x` nằm phía trước `hip_x` (**Short Finish / Cắt cụt pha đẩy**); véc-tơ vận tốc bàn tay hướng thẳng lên trên `> 45°` trong khi lòng bàn tay vẫn úp ngửa lên mặt nước (lỗi múc nước hất lên).
+  - **Cảnh báo lỗi:** `release_wrist_x` nằm phía trước `hip_x` (**Short Finish / Cắt cụt pha đẩy**); véc-tơ vận tốc bàn tay hướng thẳng lên trên `  45°` trong khi lòng bàn tay vẫn úp ngửa lên mặt nước (lỗi múc nước hất lên).
 
 ---
 

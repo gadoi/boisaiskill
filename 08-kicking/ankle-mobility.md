@@ -5,7 +5,7 @@ aliases: ["Độ Dẻo Cổ Chân & Kỹ Thuật Đạp Ít Bọt", "ankle-mobil
 
 # Độ Dẻo Cổ Chân & Kỹ Thuật Đạp Ít Bọt (*Ankle Mobility*)
 
-> **Thuộc phần:** `08-kicking/` | **Trình độ:** Cơ bản → Nâng cao | **Thời gian đọc:** ~11 phút
+  **Thuộc phần:** `08-kicking/` | **Trình độ:** Cơ bản → Nâng cao | **Thời gian đọc:** ~11 phút
 
 ## Tổng Quan (Overview)
 Bạn có thể có đôi chân khỏe nhất phòng gym, nhưng nếu **cổ chân cứng vuông góc 90°** (thường gặp ở người chạy bộ, đạp xe, đá bóng hoặc ngồi làm việc nhiều), mỗi cú đạp chân dưới nước sẽ hoạt động như một **cái phanh kéo ngược bạn lại** thay vì tạo lực đẩy! Cải thiện độ dẻo duỗi cổ chân (**Plantar Flexion**) thêm chỉ `15–20°` là nâng cấp có tỷ suất sinh lời cao nhất giúp cú đạp chân trở nên êm ái, ít bọt và tự động tăng tốc độ bơi.
@@ -31,7 +31,7 @@ $$F_x = F_{\text{foot}} \cdot \sin(\phi - 90°)$$
 
 - Nếu cổ chân dựng đứng ($\phi = 90°$): $\sin(0°) = 0 \implies$ **0 lực đẩy tiến**, trong khi diện tích mặt phẳng lòng bàn chân hứng trực diện dòng nước tạo ra **Form Drag cực đại**!
 - Nếu cổ chân duỗi đạt $\phi = 160°$: $\sin(70°) \approx 0.94$ — hơn **94% lực quất bàn chân** chuyển hóa thành véc-tơ đẩy tiến và lực nâng giữ hông nổi.
-- Nghiên cứu của Willems et al. (2014) chứng minh rằng **cải thiện độ dẻo Plantar Flexion** có tương quan trực tiếp mạnh nhất ($r > 0.72$) với vận tốc đạp chân không ván của VĐV bơi — thậm chí quan trọng hơn cả sức mạnh cơ đùi!
+- Nghiên cứu của Willems et al. (2014) chứng minh rằng **cải thiện độ dẻo Plantar Flexion** có tương quan trực tiếp mạnh nhất ($r   0.72$) với vận tốc đạp chân không ván của VĐV bơi — thậm chí quan trọng hơn cả sức mạnh cơ đùi!
 
 ### Cơ Sinh Học (Biomechanics)
 Các cấu trúc giải phẫu giới hạn độ duỗi cổ chân (*Plantar Flexion*) ở người trưởng thành:
@@ -41,12 +41,12 @@ Các cấu trúc giải phẫu giới hạn độ duỗi cổ chân (*Plantar Fl
 
 ```mermaid
 flowchart TD
-    A["Kiểm tra góc duỗi cổ chân<br/>(Plantar Flexion Angle φ)"] --> B{"φ ≥ 165°?"}
-    B -->|"Có (Cổ chân dẻo mềm)"| C["Mu bàn chân hướng về sau-dưới<br/>Hoạt động như Chân vịt tự nhiên"]
-    C --> D["Tạo lực đẩy tiến mạnh<br/>Ít bọt, không tốn sức đùi"]
-    B -->|"Không (φ < 140°, cổ chân cứng)"| E["Mũi chân dựng tạo phanh nước<br/>Tăng Form Drag cực lớn"]
-    E --> F["Chương trình 4 tuần:<br/>Giãn ngồi gót + Lăn cơ chày trước<br/>+ Tập chân vịt ngắn (Short Fins)"]
-    F --> C
+    A["Kiểm tra góc duỗi cổ chân<br/ (Plantar Flexion Angle φ)"] --  B{"φ ≥ 165°?"}
+    B -- |"Có (Cổ chân dẻo mềm)"| C["Mu bàn chân hướng về sau-dưới<br/ Hoạt động như Chân vịt tự nhiên"]
+    C --  D["Tạo lực đẩy tiến mạnh<br/ Ít bọt, không tốn sức đùi"]
+    B -- |"Không (φ < 140°, cổ chân cứng)"| E["Mũi chân dựng tạo phanh nước<br/ Tăng Form Drag cực lớn"]
+    E --  F["Chương trình 4 tuần:<br/ Giãn ngồi gót + Lăn cơ chày trước<br/ + Tập chân vịt ngắn (Short Fins)"]
+    F --  C
 ```
 
 ---
@@ -58,13 +58,13 @@ Cổ chân dẻo không chỉ giúp bạn đạp nhanh hơn ở 6-beat kick — 
 ### Hướng Dẫn Từng Bước & Cảm Giác Nước (Step-by-Step & Water Cues)
 1. **Bài tự kiểm tra 10 giây trên sàn (*Seated Heel-Sit Test*)**: Quỳ gối trên thảm, duỗi thẳng mu bàn chân áp sát sàn và từ từ ngồi mông lên hai gót chân.
    - Nếu mu bàn chân áp phẳng hoàn toàn xuống sàn và không đau tức mặt trước cổ chân → Độ dẻo tốt (`≥ 170°`).
-   - Nếu cổ chân bị hở cao khỏi sàn `> 3–5 cm` hoặc đau căng tức ngay lập tức → Bạn cần ưu tiên lộ trình giãn cổ chân 10 phút/ngày!
+   - Nếu cổ chân bị hở cao khỏi sàn `  3–5 cm` hoặc đau căng tức ngay lập tức → Bạn cần ưu tiên lộ trình giãn cổ chân 10 phút/ngày!
 2. **Thả lỏng bàn chân như "vớ rỗng"**: Đừng gồng cố "duỗi thật cứng" mũi chân trong nước (dễ gây chuột rút lòng bàn chân!). Hãy để **áp lực dòng nước tự đẩy bàn chân bạn duỗi thẳng ra sau** khi bạn đánh đùi lên–xuống.
 3. **Giữ đầu ngón chân hơi xoay vào trong (`5–10°`)**: Hai ngón chân cái hướng nhẹ vào nhau giúp mu bàn chân phẳng hơn và đón trọn dòng nước ở pha đạp xuống.
 4. **Đạp kín dưới mặt nước (Ít bọt)**: Giữ toàn bộ bàn chân ngập dưới nước, chỉ để gót chân khẽ lướt qua mặt nước tạo tiếng sủi êm ái.
 
 ![So sánh góc duỗi cổ chân Plantar Flexion đạt chuẩn 175 độ với cổ chân cứng 110 độ](../images/08-ankle-mobility-plantar-flexion.png)
-<!-- IMAGE_PROMPT: Technical biomechanical comparison diagram of two swimmer feet during the freestyle downbeat kick: Top shows flexible 175-degree plantar flexion acting like a smooth hydrofoil fin with green backward-pushing water vortices; Bottom shows stiff 110-degree dorsiflexed ankle creating red frontal drag and braking turbulence. -->
+<!-- IMAGE_PROMPT: Technical biomechanical comparison diagram of two swimmer feet during the freestyle downbeat kick: Top shows flexible 175-degree plantar flexion acting like a smooth hydrofoil fin with green backward-pushing water vortices; Bottom shows stiff 110-degree dorsiflexed ankle creating red frontal drag and braking turbulence. -- 
 
 ### Mẹo Nâng Cao (Advanced Tips)
 - **Chống chuột rút lòng bàn chân khi tập dẻo cổ chân**: Chuột rút xảy ra khi bạn cố tình co các cơ nội tại lòng bàn chân để bẻ mũi chân xuống. Giải pháp: **uống đủ nước + điện giải**, tập thả lỏng các ngón chân (không quắp ngón chân), và tăng thời lượng dùng chân vịt ngắn từ từ (`200m → 400m`).
@@ -117,8 +117,8 @@ Cổ chân dẻo không chỉ giúp bạn đạp nhanh hơn ở 6-beat kick — 
 | Chỉ số (Metric) | Người mới | Trung cấp | Nâng cao (`< 1:30/100m`) |
 | :--- | :---: | :---: | :---: |
 | **Góc duỗi cổ chân Plantar Flexion (dưới nước)** | `< 140°` | `150–162°` | `165–185°` |
-| **Khoảng hở cổ chân – sàn khi Seated Heel-Sit** | `> 4 cm` | `1–3 cm` | `0 cm` (áp phẳng hoàn toàn) |
-| **Tốc độ 25m Kick trần (không ván, không fins)** | `> 38 giây` | `26–34 giây` | `< 23 giây` |
+| **Khoảng hở cổ chân – sàn khi Seated Heel-Sit** | `  4 cm` | `1–3 cm` | `0 cm` (áp phẳng hoàn toàn) |
+| **Tốc độ 25m Kick trần (không ván, không fins)** | `  38 giây` | `26–34 giây` | `< 23 giây` |
 | **Tần suất bị chuột rút bàn chân khi bơi** | Thường xuyên | Thỉnh thoảng | `0 lần` |
 
 ---

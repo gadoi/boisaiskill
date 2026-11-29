@@ -145,8 +145,8 @@ Với cự ly 50m thi đấu chuyên nghiệp, VĐV thường chỉ thở `0–2
 
 **Liên kết chéo:**
 - Chương trước: [Xoay Trục Dọc 30–45°](../06-rotation/body-rotation.md)
-- Chương tiếp theo: [Pha Vào Nước "Xỏ Kim" & Vươn Tay](../09-catch/hand-entry-and-extension.md)
-- Kỹ thuật liên quan: [Cân Bằng & Pha Trượt](../04-body-position/balance-and-glide.md) · [Kỹ Thuật Chân 2-Beat](../08-kicking/two-beat-kick.md)
+- Chương tiếp theo: [Cách Vận Hành & Điều Tiết Oxy: Nuôi Não, Tim & Cơ Bắp](oxygen-physiology-brain-heart-muscle.md)
+- Kỹ thuật liên quan: [Cân Bằng & Pha Trượt](../04-body-position/balance-and-glide.md) · [Thở Cơ Hoành 360° & BOLT Score](diaphragmatic-and-co2-tolerance.md)
 - Tra cứu thuật ngữ: [Glossary](../24-appendix/glossary.md)
 
 ---

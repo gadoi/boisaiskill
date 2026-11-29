@@ -5,7 +5,7 @@ aliases: ["Bài Tập Dây Kháng Lực", "resistance-band-and-medball"]
 
 # Bài Tập Dây Kháng Lực (*Resistance Band*) & Bóng Tạ (*Medicine Ball*)
 
-> **Thuộc phần:** `18-strength/` | **Trình độ:** Cơ bản → Nâng cao | **Thời gian đọc:** ~11 phút
+  **Thuộc phần:** `18-strength/` | **Trình độ:** Cơ bản → Nâng cao | **Thời gian đọc:** ~11 phút
 
 ## Tổng Quan (Overview)
 Nếu phòng gym xây dựng sức mạnh nền tảng, thì **Dây kháng lực (*Swim Cords / Resistance Bands*)** và **Bóng tạ (*Medicine Ball*)** chính là **cầu nối hoàn hảo nhất** chuyển hóa sức mạnh đó thành **kỹ thuật EVF sắc nét, sức bền cơ xô và công suất xoay hông bùng nổ** ngay trên bờ hồ hoặc tại nhà. Chỉ cần `10–15 phút` với dây kháng lực mô phỏng sải tay, bạn có thể khắc sâu góc khuỷu EVF `110°` vào trí nhớ cơ bắp nhanh gấp nhiều lần so với chỉ bơi dưới nước.
@@ -39,12 +39,12 @@ Tại sao **Dây kháng lực (*Elastic Resistance*)** lại phù hợp với b�
 
 ```mermaid
 flowchart LR
-    A["Dây Kháng Lực (Swim Cords)<br/>Tải nhẹ–vừa, Neo ngang ngực"] --> B["1. Catch-Only EVF<br/>(Khóa khuỷu cao, dựng cẳng tay)"]
-    B --> C["2. Full Alternating Pull<br/>(Tăng tốc mượt tới ngang đùi)"]
-    C --> D["3. Triceps Finish<br/>(Dứt điểm 30% cuối pha Push)"]
-    E["Medicine Ball (3–5 kg)<br/>Ném bùng nổ tốc độ cao"] --> F["Rotational Wall Throw<br/>(Hông xoay → Core → Tay)"]
-    E --> G["Overhead Medball Slam<br/>(Công suất Cơ Xô + Core)"]
-    D & F & G --> H["Tăng DPS & Tốc Độ Kéo<br/>Giữ Form EVF Bền Bỉ"]
+    A["Dây Kháng Lực (Swim Cords)<br/ Tải nhẹ–vừa, Neo ngang ngực"] --  B["1. Catch-Only EVF<br/ (Khóa khuỷu cao, dựng cẳng tay)"]
+    B --  C["2. Full Alternating Pull<br/ (Tăng tốc mượt tới ngang đùi)"]
+    C --  D["3. Triceps Finish<br/ (Dứt điểm 30% cuối pha Push)"]
+    E["Medicine Ball (3–5 kg)<br/ Ném bùng nổ tốc độ cao"] --  F["Rotational Wall Throw<br/ (Hông xoay → Core → Tay)"]
+    E --  G["Overhead Medball Slam<br/ (Công suất Cơ Xô + Core)"]
+    D & F & G --  H["Tăng DPS & Tốc Độ Kéo<br/ Giữ Form EVF Bền Bỉ"]
 ```
 
 ---
@@ -68,7 +68,7 @@ Rất nhiều người bơi bận rộn chỉ có thể xuống hồ `2–3 bu�
    - Giơ bóng thẳng qua đầu (mô phỏng góc vươn Streamline), siết Core và **dùng cơ xô đập mạnh bóng xuống sàn** ngay trước mũi chân — phát triển sức mạnh kéo dọc siêu hiệu quả!
 
 ![Minh họa kỹ thuật kéo dây kháng lực EVF gập hông 75 độ và bài ném bóng tạ xoay hông](../images/18-band-medball-evf.png)
-<!-- IMAGE_PROMPT: Dual-panel dryland coaching diagram: Left panel shows swimmer hinged at 75 degrees pulling resistance swim cords with green vertical forearm EVF alignment at 110 degrees elbow angle and flat back; Right panel shows dynamic Rotational Medicine Ball Wall Throw with kinetic chain force arrows flowing from back foot -> hips -> obliques -> arms. -->
+<!-- IMAGE_PROMPT: Dual-panel dryland coaching diagram: Left panel shows swimmer hinged at 75 degrees pulling resistance swim cords with green vertical forearm EVF alignment at 110 degrees elbow angle and flat back; Right panel shows dynamic Rotational Medicine Ball Wall Throw with kinetic chain force arrows flowing from back foot -  hips -  obliques -  arms. -- 
 
 ### Mẹo Nâng Cao (Advanced Tips)
 - **Chọn đúng độ nặng dây kháng lực**:
@@ -106,7 +106,7 @@ Rất nhiều người bơi bận rộn chỉ có thể xuống hồ `2–3 bu�
 | **Dùng dây quá nặng gây sụp khuỷu** | Khuỷu tay tụt thẳng về sau giống động tác kéo xà ngang | Chọn dây nặng vượt khả năng giữ EVF | Đổi sang dây nhẹ hơn hoặc bước gần điểm neo hơn, tập trước gương |
 | **Đứng quá thẳng lưng khi kéo dây** | Góc kéo không giống hướng nước, chỉ mỏi tay sau | Không gập hông đủ `60–80°` | Gập hông sâu (gối hơi trùng nhẹ), lưng phẳng song song sàn |
 | **Đung đưa người lấy đà khi kéo dây** | Lưng dưới mỏi, mất kiểm soát Core | Cố kéo quá nhanh khi cơ xô đã mệt | Siết chặt Core 30%, giữ thân bất động chỉ xoay nhẹ khung sườn |
-| **Chọn bóng tạ quá nặng (> 8 kg)** | Động tác ném chậm chạp, mất tính bùng nổ, dễ chấn thương lưng | Nhầm lẫn bài tập công suất (Power) với bài nâng tạ nặng | Dùng bóng nhẹ `3–5 kg` và tập trung vào **tốc độ xoay hông tối đa** |
+| **Chọn bóng tạ quá nặng (  8 kg)** | Động tác ném chậm chạp, mất tính bùng nổ, dễ chấn thương lưng | Nhầm lẫn bài tập công suất (Power) với bài nâng tạ nặng | Dùng bóng nhẹ `3–5 kg` và tập trung vào **tốc độ xoay hông tối đa** |
 
 ---
 

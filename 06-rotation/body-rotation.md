@@ -5,7 +5,7 @@ aliases: ["Xoay Trục Dọc 30", "body-rotation"]
 
 # Xoay Trục Dọc 30–45° & Phối Hợp Chéo (*Body Rotation*)
 
-> **Thuộc phần:** `06-rotation/` | **Trình độ:** Cơ bản → Nâng cao | **Thời gian đọc:** ~11 phút
+  **Thuộc phần:** `06-rotation/` | **Trình độ:** Cơ bản → Nâng cao | **Thời gian đọc:** ~11 phút
 
 ## Tổng Quan (Overview)
 Bơi sải không phải là môn thể thao di chuyển trên bụng phẳng — đó là một **điệu xoay nhịp nhàng quanh trục dọc** từ đỉnh đầu xuống gót chân. Xoay thân đúng góc **`30–45°`** đồng bộ giữa vai và hông mang lại 4 lợi ích khổng lồ cùng lúc: **tăng tầm vươn (DPS), kích hoạt cơ xô (Lat), giải phóng khớp vai khi rút tay và tạo cửa sổ thở tự nhiên không cần ngẩng đầu**.
@@ -42,11 +42,11 @@ Phân biệt **2 kiểu xoay theo cự ly** (từ nghiên cứu của Psycharaki
 
 ```mermaid
 flowchart LR
-    A["Tay Phải vào nước & vươn dài"] --> B["Vai & Hông Phải xoay XUỐNG 35–45°<br/>(Đồng bộ chân Trái đập nhẹ)"]
-    B --> C["Vai Trái nổi cao khỏi mặt nước<br/>(Rút tay Trái thả lỏng dễ dàng)"]
-    C --> D["Tay Phải dựng EVF & Bắt nước"]
-    D --> E["Hông Trái xoay XUỐNG kéo theo<br/>Pha Pull–Push mạnh của Tay Phải"]
-    E --> F["Chu kỳ đối xứng 2 bên<br/>(Trục đầu cố định)"]
+    A["Tay Phải vào nước & vươn dài"] --  B["Vai & Hông Phải xoay XUỐNG 35–45°<br/ (Đồng bộ chân Trái đập nhẹ)"]
+    B --  C["Vai Trái nổi cao khỏi mặt nước<br/ (Rút tay Trái thả lỏng dễ dàng)"]
+    C --  D["Tay Phải dựng EVF & Bắt nước"]
+    D --  E["Hông Trái xoay XUỐNG kéo theo<br/ Pha Pull–Push mạnh của Tay Phải"]
+    E --  F["Chu kỳ đối xứng 2 bên<br/ (Trục đầu cố định)"]
 ```
 
 ---
@@ -64,7 +64,7 @@ Xoay trục dọc biến bơi sải từ môn **"đẩy tạ bằng hai tay"** t
 4. **Xoay đối xứng cả bên không thở**: Đây là bí quyết của VĐV đỉnh cao — ngay cả ở những sải bạn không xoay đầu lấy hơi, vai và hông bên đó vẫn phải xoay đủ `35–40°` như bên thở.
 
 ![Sơ đồ góc xoay trục dọc 30–45 độ nhìn từ phía trước dưới nước](../images/06-rotation-axis-angle.png)
-<!-- IMAGE_PROMPT: Technical front underwater cross-section diagram of a freestyle swimmer showing longitudinal axis rotation at 40 degrees (green optimal zone 30-45 deg), with head remaining completely neutral and stationary on the center axis while shoulders and hips roll in sync, contrasted with a red warning zone >60 deg over-rotation. -->
+<!-- IMAGE_PROMPT: Technical front underwater cross-section diagram of a freestyle swimmer showing longitudinal axis rotation at 40 degrees (green optimal zone 30-45 deg), with head remaining completely neutral and stationary on the center axis while shoulders and hips roll in sync, contrasted with a red warning zone  60 deg over-rotation. -- 
 
 ### Mẹo Nâng Cao (Advanced Tips)
 - **Kiểm soát "Đỉnh xoay" (*Peak Roll Timing*)**: Đỉnh góc xoay (`40–45°`) phải đạt được vào cuối pha trượt (*Glide*) của tay trước — đúng thời điểm tay đó chuẩn bị dựng EVF. Sau đó thân bắt đầu xoay ngược trở về `0°` để tiếp lực cho pha Pull. Nếu bạn xoay muộn (khi đã kéo gần xong), bạn đang lãng phí toàn bộ lực hông!
@@ -89,7 +89,7 @@ Xoay trục dọc biến bơi sải từ môn **"đẩy tạ bằng hai tay"** t
 - **Điểm khớp cần trích xuất (Keypoints):** `left_shoulder`, `right_shoulder`, `left_hip`, `right_hip`, `nose`, `forehead`.
 - **Ngưỡng phát hiện lỗi tự động:**
   - **Đạt chuẩn:** $\theta_{\text{shoulder}} \in [35°, 48°]$; $\theta_{\text{hip}} \in [30°, 45°]$; chênh lệch góc xoay tối đa giữa bên trái và bên phải `< 8°`.
-  - **Cảnh báo lỗi:** Chênh lệch trái–phải `> 15°` (mất đối xứng nặng); $\theta_{\text{hip}} > 60°$ (xoay lố); đầu xoay `> 10°` trong các sải không thở.
+  - **Cảnh báo lỗi:** Chênh lệch trái–phải `  15°` (mất đối xứng nặng); $\theta_{\text{hip}}   60°$ (xoay lố); đầu xoay `  10°` trong các sải không thở.
 
 ---
 
@@ -97,7 +97,7 @@ Xoay trục dọc biến bơi sải từ môn **"đẩy tạ bằng hai tay"** t
 | Lỗi thường gặp | Triệu chứng nhận biết | Nguyên nhân gốc | Cách sửa (Correction) |
 | :--- | :--- | :--- | :--- |
 | **Mất đối xứng (Chỉ xoay bên thở)** | Bơi nghiêng lệch sang 1 bên, một tay kéo mạnh hơn hẳn tay kia | Thói quen chỉ thở 1 bên nhiều năm khiến bên nghịch bị cứng | Tập thở song phương (mỗi 3 sải) trong khởi động + tập Lead-Arm Balance Roll |
-| **Xoay lố (> 60° — Over-Rotation)** | Bụng gần ngửa lên trời khi thở, hai chân đá cắt kéo mạnh | Quá đà khi xoay lấy hơi, thiếu cơ chéo bụng hãm lại | Giới hạn góc xoay rốn tối đa `45°`, giữ 1 mắt kính luôn chạm nước khi thở |
+| **Xoay lố (  60° — Over-Rotation)** | Bụng gần ngửa lên trời khi thở, hai chân đá cắt kéo mạnh | Quá đà khi xoay lấy hơi, thiếu cơ chéo bụng hãm lại | Giới hạn góc xoay rốn tối đa `45°`, giữ 1 mắt kính luôn chạm nước khi thở |
 | **Bơi phẳng (< 15° — Flat Swimming)** | Vai không nhấc khỏi mặt nước, phải vung tay ngang sát mặt nước | Không xoay hông, kéo thuần bằng cơ vai | Tập 6-Kick Switch và 3-Kick Switch với chân vịt ngắn |
 | **Xoay đầu theo vai ở mọi sải** | Chóng mặt, thân uốn éo sang hai bên | Cổ không tách biệt được khỏi chuyển động xoay của xương bả vai | Tập bơi với Snorkel nhìn chằm chằm vào đường gạch đen đáy hồ |
 
@@ -115,10 +115,10 @@ Xoay trục dọc biến bơi sải từ môn **"đẩy tạ bằng hai tay"** t
 ## Chỉ Số Đo Lường (KPI)
 | Chỉ số (Metric) | Người mới | Trung cấp | Nâng cao (`< 1:30/100m`) |
 | :--- | :---: | :---: | :---: |
-| **Góc xoay vai đỉnh ($\theta_{\text{shoulder}}$)** | `< 20°` hoặc `> 60°` | `28–38°` | `35–45°` |
+| **Góc xoay vai đỉnh ($\theta_{\text{shoulder}}$)** | `< 20°` hoặc `  60°` | `28–38°` | `35–45°` |
 | **Góc xoay hông đỉnh ($\theta_{\text{hip}}$)** | `< 15°` | `25–35°` | `30–45°` |
-| **Độ lệch đối xứng trái – phải** | `> 18°` | `8–15°` | `< 6°` |
-| **Độ xoay đầu ở sải không thở** | `> 15°` | `6–12°` | `< 5°` (gần như bất động) |
+| **Độ lệch đối xứng trái – phải** | `  18°` | `8–15°` | `< 6°` |
+| **Độ xoay đầu ở sải không thở** | `  15°` | `6–12°` | `< 5°` (gần như bất động) |
 
 ---
 

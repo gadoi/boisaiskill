@@ -5,7 +5,7 @@ aliases: ["Lực Đẩy, Lực Nâng", "propulsion-and-lift"]
 
 # Lực Đẩy, Lực Nâng (Bernoulli) & Hiệu Ứng Xoáy Nước
 
-> **Thuộc phần:** `03-hydrodynamics/` | **Trình độ:** Trung cấp → Nâng cao | **Thời gian đọc:** ~12 phút
+  **Thuộc phần:** `03-hydrodynamics/` | **Trình độ:** Trung cấp → Nâng cao | **Thời gian đọc:** ~12 phút
 
 ## Tổng Quan (Overview)
 Sau khi đã giảm tối đa lực cản, câu hỏi tiếp theo của bơi tốc độ là: **Bàn tay và cẳng tay thực sự tạo ra lực đẩy tiến về trước bằng cơ chế vật lý nào?** Bơi hiện đại không còn tranh cãi cực đoan giữa "kéo thẳng" hay "kéo chữ S" — mà kết hợp thông minh cả **Lực đẩy phản lực (Drag Propulsion)**, **Lực nâng thủy động (Lift Propulsion)** và **Cơ chế tạo xoáy (Vortex Shedding)** để giữ tay nhẹ nhưng tạo xung lượng tối đa.
@@ -53,9 +53,9 @@ Các nghiên cứu CFD (*Computational Fluid Dynamics* — Lorente et al., Duke 
 
 ```mermaid
 flowchart LR
-    A["Catch (0–30%)<br/>Tốc độ chậm & chắc<br/>Góc tấn α ≈ 40–50°"] --> B["Mid-Pull (30–70%)<br/>Tăng tốc đều bằng Cơ Xô<br/>Góc EVF vuông góc (α ≈ 80–90°)"]
-    B --> C["Push / Finish (70–100%)<br/>Tốc độ bàn tay MAX<br/>Tạo Vortex tách gọn ngang đùi"]
-    C --> D["Tổng hợp Drag + Lift + Vortex<br/>Xung lượng đẩy tối đa, tay nhẹ"]
+    A["Catch (0–30%)<br/ Tốc độ chậm & chắc<br/ Góc tấn α ≈ 40–50°"] --  B["Mid-Pull (30–70%)<br/ Tăng tốc đều bằng Cơ Xô<br/ Góc EVF vuông góc (α ≈ 80–90°)"]
+    B --  C["Push / Finish (70–100%)<br/ Tốc độ bàn tay MAX<br/ Tạo Vortex tách gọn ngang đùi"]
+    C --  D["Tổng hợp Drag + Lift + Vortex<br/ Xung lượng đẩy tối đa, tay nhẹ"]
 ```
 
 ---
@@ -76,7 +76,7 @@ Hiểu đúng về **tăng tốc lũy tiến** và **khe hở ngón tay tự nhi
 4. **Kéo gần đường thẳng dưới vai (Biến thể chữ I mềm)**: Thay vì vẽ chữ S ngoằn ngoèo rộng gây lắc hông, giữ bàn tay di chuyển gần thẳng dọc dưới trục vai–hông với độ uốn tự nhiên nhẹ theo chuyển động xoay thân.
 
 ![Phân bố véc-tơ lực đẩy, lực nâng Bernoulli và khe hở ngón tay tối ưu trong pha kéo](../images/03-hydrodynamics-propulsion-lift.png)
-<!-- IMAGE_PROMPT: Technical fluid dynamics diagram showing three panels: (1) Hand & forearm EVF paddle area with velocity gradient arrows from slow catch to fast push; (2) Bernoulli lift & drag resultant vector at 45-degree angle of attack; (3) Close-up CFD visualization of relaxed hand with 3mm finger spacing showing boundary-layer bridging increasing effective paddle surface. -->
+<!-- IMAGE_PROMPT: Technical fluid dynamics diagram showing three panels: (1) Hand & forearm EVF paddle area with velocity gradient arrows from slow catch to fast push; (2) Bernoulli lift & drag resultant vector at 45-degree angle of attack; (3) Close-up CFD visualization of relaxed hand with 3mm finger spacing showing boundary-layer bridging increasing effective paddle surface. -- 
 
 ### Mẹo Nâng Cao (Advanced Tips)
 - **Đừng đẩy tay quá dài lên trên mặt nước ở cuối pha Push**: Nếu tiếp tục ấn bàn tay hướng lên trên khi đã qua hông, bạn sẽ tạo ra lực đẩy hướng **xuống đáy** (làm chìm hông). Kết thúc lực đẩy ngay khi ngón cái lướt ngang túi quần/đùi, rồi lập tức chuyển sang thả lỏng Recovery.
@@ -131,7 +131,7 @@ Hiểu đúng về **tăng tốc lũy tiến** và **khe hở ngón tay tự nhi
 | Chỉ số (Metric) | Người mới | Trung cấp | Nâng cao (`< 1:30/100m`) |
 | :--- | :---: | :---: | :---: |
 | **Tỷ lệ vận tốc tay ($v_{\text{push}} / v_{\text{catch}}$)** | `< 1.0` (nhanh đầu, chậm cuối) | `1.2–1.5` | `1.6–2.2` (tăng tốc mượt) |
-| **Tốc độ Front Sculling 25m (không đập chân)** | `> 45 giây` | `32–40 giây` | `< 30 giây` |
+| **Tốc độ Front Sculling 25m (không đập chân)** | `  45 giây` | `32–40 giây` | `< 30 giây` |
 | **Độ dài pha kéo dưới nước (Entry → Finish)** | Cắt cụt ngang ngực/rốn | Qua hông | Hoàn tất gọn ngang đùi trên |
 | **DPS trung bình (bể 25m, pace thoải mái)** | `< 1.1 m/sải` | `1.2–1.4 m/sải` | `1.5–1.9+ m/sải` |
 

@@ -5,7 +5,7 @@ aliases: ["Chiến Thuật Sprint, Pool Pacing, Starts & Flip Turns", "sprint-st
 
 # Chiến Thuật Sprint, Pool Pacing, Starts & Flip Turns
 
-> **Thuộc phần:** `16-sprint/` | **Trình độ:** Trung cấp → Nâng cao | **Thời gian đọc:** ~12 phút
+  **Thuộc phần:** `16-sprint/` | **Trình độ:** Trung cấp → Nâng cao | **Thời gian đọc:** ~12 phút
 
 ## Tổng Quan (Overview)
 Trong bơi bể (`25m` và `50m`), tốc độ bơi mặt nước chỉ là một phần của bức tranh. Một cú **xuất phát (*Track Start*)** chuẩn xác giúp bạn dẫn trước `0.5–1.0 giây` ngay ở `15m` đầu tiên; và thành thạo **Lộn vòng chạm tường (*Flip Turn / Tumble Turn*)** giúp bạn tiết kiệm **`0.5–1.0 giây` ở mỗi thành bể** — tức là rút ngay **`2–3 giây` trên `100m` bể 25m** và **`20–30 giây` trên `1.500m`** mà không hề phải quạt tay mạnh hơn! Chương này hệ thống hóa toàn bộ kỹ thuật **Starts, Flip Turns, Pool Pacing và Chiến thuật Sprint** để bứt phá mốc `< 1:30/100m`.
@@ -49,10 +49,10 @@ Trong bơi bể (`25m` và `50m`), tốc độ bơi mặt nước chỉ là mộ
 
 ```mermaid
 flowchart LR
-    A["Qua vạch chữ T (2m trước tường)<br/>Giữ tốc độ, KHÔNG thở sải cuối"] --> B["Hai tay dọc hông + Cằm sát ngực<br/>Cuộn chặt 'Tight Ball' + Thở mũi nhẹ"]
-    B --> C["Đặt bàn chân lên tường (gối 90°)<br/>Khóa Streamline SẴN ở tư thế ngửa/nghiêng"]
-    C --> D["Đạp bật sâu 0.6 m + Xoay về sấp<br/>2–3 cú Dolphin Kick"]
-    D --> E["Breakout không thở vượt vạch 5–7m<br/>Tiết kiệm 0.7–1.0 giây/tường"]
+    A["Qua vạch chữ T (2m trước tường)<br/ Giữ tốc độ, KHÔNG thở sải cuối"] --  B["Hai tay dọc hông + Cằm sát ngực<br/ Cuộn chặt 'Tight Ball' + Thở mũi nhẹ"]
+    B --  C["Đặt bàn chân lên tường (gối 90°)<br/ Khóa Streamline SẴN ở tư thế ngửa/nghiêng"]
+    C --  D["Đạp bật sâu 0.6 m + Xoay về sấp<br/ 2–3 cú Dolphin Kick"]
+    D --  E["Breakout không thở vượt vạch 5–7m<br/ Tiết kiệm 0.7–1.0 giây/tường"]
 ```
 
 ---
@@ -71,7 +71,7 @@ Làm chủ **Flip Turn** và **Pacing 100m** là con đường ngắn nhất đ�
 4. **Bước 4 — Lộn vòng đầy đủ (Đạp + Xoay sấp + Dolphin + Breakout)**: Đạp tường ở tư thế ngửa/nghiêng `45°`, xoay mượt về sấp trong 2 cú Dolphin Kick rồi tung sải Breakout đầu tiên không thở!
 
 ![Minh họa 4 pha chuẩn của cú Flip Turn chạm tường và kỹ thuật Track Start](../images/16-sprint-flip-turn-start.png)
-<!-- IMAGE_PROMPT: Technical 4-stage underwater sequence diagram of a Freestyle Flip Turn: (1) Approach over the T-mark with no last-stroke breath; (2) Tight somersault ball with hands at hips and gentle nasal exhale; (3) Planted feet on wall at 90-deg knees while supine/45-deg with arms already locked in Streamline; (4) Push-off at 0.6m depth rotating to prone with 2-3 dolphin kicks into non-breathing breakout. -->
+<!-- IMAGE_PROMPT: Technical 4-stage underwater sequence diagram of a Freestyle Flip Turn: (1) Approach over the T-mark with no last-stroke breath; (2) Tight somersault ball with hands at hips and gentle nasal exhale; (3) Planted feet on wall at 90-deg knees while supine/45-deg with arms already locked in Streamline; (4) Push-off at 0.6m depth rotating to prone with 2-3 dolphin kicks into non-breathing breakout. -- 
 
 ### Mẹo Nâng Cao (Advanced Tips)
 - **Quy tắc "Chạm đích không ngẩng đầu" (*No-Breath Sprint Finish*)**: Trong `5–10m` cuối cùng của cự ly `50m` hoặc `100m`, **tuyệt đối không xoay đầu thở** và không ngẩng lên nhìn thành bể — cúi đầu, giữ nhịp 6-beat tối đa và vươn dài một tay chạm mạnh vào bảng đích!
@@ -119,9 +119,9 @@ Làm chủ **Flip Turn** và **Pacing 100m** là con đường ngắn nhất đ�
 ## Chỉ Số Đo Lường (KPI)
 | Chỉ số (Metric) | Người mới | Trung cấp | Nâng cao (`< 1:30/100m`) |
 | :--- | :---: | :---: | :--- |
-| **Thời gian Turn (`5m-In` → `5m-Out`)** | `> 9.0 giây` (Open Turn) | `7.5–8.5 giây` | `5.8–7.0 giây` (Flip Turn sắc) |
-| **Chênh lệch 50m đầu vs 50m cuối (Test 100m)** | `> 6 giây` (*Fly & Die*) | `3–5 giây` | `1.5–2.5 giây` (kiểm soát tốt) |
-| **Thời gian từ tường tới vạch 15m (Start/Push)** | `> 12.5 giây` | `10.5–12.0 giây` | `< 9.8 giây` |
+| **Thời gian Turn (`5m-In` → `5m-Out`)** | `  9.0 giây` (Open Turn) | `7.5–8.5 giây` | `5.8–7.0 giây` (Flip Turn sắc) |
+| **Chênh lệch 50m đầu vs 50m cuối (Test 100m)** | `  6 giây` (*Fly & Die*) | `3–5 giây` | `1.5–2.5 giây` (kiểm soát tốt) |
+| **Thời gian từ tường tới vạch 15m (Start/Push)** | `  12.5 giây` | `10.5–12.0 giây` | `< 9.8 giây` |
 
 ---
 

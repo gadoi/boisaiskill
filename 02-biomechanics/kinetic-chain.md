@@ -5,7 +5,7 @@ aliases: ["Chuỗi Truyền Lực", "kinetic-chain"]
 
 # Chuỗi Truyền Lực (Kinetic Chain): Chân → Hông → Core → Vai → Tay
 
-> **Thuộc phần:** `02-biomechanics/` | **Trình độ:** Cơ bản → Nâng cao | **Thời gian đọc:** ~12 phút
+  **Thuộc phần:** `02-biomechanics/` | **Trình độ:** Cơ bản → Nâng cao | **Thời gian đọc:** ~12 phút
 
 ## Tổng Quan (Overview)
 Bí quyết để bơi tốc độ cao mà **tay vẫn nhẹ như không** nằm ở một nguyên lý cơ sinh học duy nhất: **bạn không tạo lực bằng cánh tay — bạn truyền lực từ thân (Hông + Core) qua cánh tay xuống nước**. Giống như cú đấm của võ sĩ boxing hay cú giao bóng tennis, sức mạnh bắt nguồn từ trục xoay trung tâm, còn bàn tay và cẳng tay chỉ đóng vai trò điểm kết nối (*anchor*) chắc chắn vào khối nước.
@@ -35,7 +35,7 @@ Khi thân người xoay từ góc $+40°$ về $0°$ rồi sang $-40°$, mô-men
 $$\tau_{\text{total}} = I_{\text{trunk}} \cdot \alpha_{\text{roll}} + \tau_{\text{lat}}$$
 
 - Nếu thân giữ phẳng ($\alpha_{\text{roll}} = 0$), 100% lực kéo phải do khớp vai và cánh tay tự gánh ($\tau_{\text{shoulder}}$).
-- Khi kích hoạt xoay trục đồng bộ ($\alpha_{\text{roll}} > 0$), **35–50% năng lượng pha kéo** được đóng góp trực tiếp từ khối cơ thân lớn (có sức bền hiếu khí vượt trội so với cơ tay).
+- Khi kích hoạt xoay trục đồng bộ ($\alpha_{\text{roll}}   0$), **35–50% năng lượng pha kéo** được đóng góp trực tiếp từ khối cơ thân lớn (có sức bền hiếu khí vượt trội so với cơ tay).
 - Đồng thời, xoay thân nghiêng `30–45°` giúp giảm diện tích tiếp xúc với mặt nước ở pha lướt, giảm **Wave Drag** đáng kể.
 
 ### Cơ Sinh Học (Biomechanics)
@@ -45,11 +45,11 @@ Sự truyền lực mượt mà phụ thuộc vào **dải cơ chéo trước �
 
 ```mermaid
 flowchart LR
-    A["Chân Trái Đập Xuống<br/>(Cơ mông & Đùi tạo điểm tựa)"] --> B["Hông Xoay 30–45°<br/>(Phát sinh Mô-men xoắn)"]
-    B --> C["Core & Cân Ngực-Thắt Lưng<br/>(Khóa trục, chống Energy Leak)"]
-    C --> D["Cơ Lưng Rộng Phải (Lat)<br/>(Co rút theo dải chéo sau)"]
-    D --> E["Cẳng Tay Phải Dựng EVF<br/>(Neo chắc vào khối nước)"]
-    E --> F["Thân Người Lao Thẳng Về Trước<br/>(Tay nhẹ, vai không quá tải)"]
+    A["Chân Trái Đập Xuống<br/ (Cơ mông & Đùi tạo điểm tựa)"] --  B["Hông Xoay 30–45°<br/ (Phát sinh Mô-men xoắn)"]
+    B --  C["Core & Cân Ngực-Thắt Lưng<br/ (Khóa trục, chống Energy Leak)"]
+    C --  D["Cơ Lưng Rộng Phải (Lat)<br/ (Co rút theo dải chéo sau)"]
+    D --  E["Cẳng Tay Phải Dựng EVF<br/ (Neo chắc vào khối nước)"]
+    E --  F["Thân Người Lao Thẳng Về Trước<br/ (Tay nhẹ, vai không quá tải)"]
 ```
 
 ---
@@ -68,7 +68,7 @@ Cơ lưng rộng (Lat) và nhóm cơ lõi–hông có tiết diện cơ lớn g�
 4. **Phối hợp chéo nhịp nhàng**: Ngay khoảnh khắc tay trái "xỏ kim" vào nước ở phía trước, hông trái xoay xuống `35–40°` đồng bộ với pha kéo mạnh của tay phải.
 
 ![Sơ đồ dải cơ chéo sau kết nối cơ xô bên kéo với cơ mông bên đối diện trong bơi sải](../images/02-kinetic-chain-sling.png)
-<!-- IMAGE_PROMPT: Biomechanical dorsal view illustration of a freestyle swimmer underwater highlighting the Posterior Oblique Sling: glowing muscular connection running diagonally from the right Latissimus Dorsi through the Thoracolumbar Fascia to the left Gluteus Maximus, with rotational arrows around the longitudinal spine axis. -->
+<!-- IMAGE_PROMPT: Biomechanical dorsal view illustration of a freestyle swimmer underwater highlighting the Posterior Oblique Sling: glowing muscular connection running diagonally from the right Latissimus Dorsi through the Thoracolumbar Fascia to the left Gluteus Maximus, with rotational arrows around the longitudinal spine axis. -- 
 
 ### Mẹo Nâng Cao (Advanced Tips)
 - **Phân biệt "Hip-Driven" vs "Shoulder-Driven"**:
@@ -94,7 +94,7 @@ Cơ lưng rộng (Lat) và nhóm cơ lõi–hông có tiết diện cơ lớn g�
 - **Điểm khớp cần trích xuất (Keypoints):** `left_shoulder`, `right_shoulder`, `left_hip`, `right_hip`, `left_ankle`, `right_ankle`.
 - **Ngưỡng phát hiện lỗi tự động:**
   - **Đạt chuẩn:** `θ_shoulder` và `θ_hip` đạt đỉnh `30–45°` lệch pha không quá `50–100 ms`; biên độ lắc ngang của hông `< 10 cm`.
-  - **Cảnh báo lỗi:** `θ_hip < 15°` (bơi thân phẳng, mất truyền lực từ hông) hoặc `θ_hip > 60°` (xoay lố gây mất kiểm soát khi thở).
+  - **Cảnh báo lỗi:** `θ_hip < 15°` (bơi thân phẳng, mất truyền lực từ hông) hoặc `θ_hip   60°` (xoay lố gây mất kiểm soát khi thở).
 
 ---
 
@@ -102,7 +102,7 @@ Cơ lưng rộng (Lat) và nhóm cơ lõi–hông có tiết diện cơ lớn g�
 | Lỗi thường gặp | Triệu chứng nhận biết | Nguyên nhân gốc | Cách sửa (Correction) |
 | :--- | :--- | :--- | :--- |
 | **Bơi thân phẳng (Flat Swimming)** | Vai và hông nằm ngang gần như suốt chu kỳ, vai rất nhanh mỏi | Không xoay hông, cố kéo hoàn toàn bằng cơ vai | Tập 6-Kick Switch để hình thành phản xạ xoay 35–45° |
-| **Xoay lố trục (> 60°)** | Gần như lật ngửa khi thở, chân cắt kéo rộng | Xoay hông không có điểm dừng, mất kiểm soát Core | Siết nhẹ cơ chéo bụng, giữ mắt chỉ nhìn ngang mặt nước khi thở |
+| **Xoay lố trục (  60°)** | Gần như lật ngửa khi thở, chân cắt kéo rộng | Xoay hông không có điểm dừng, mất kiểm soát Core | Siết nhẹ cơ chéo bụng, giữ mắt chỉ nhìn ngang mặt nước khi thở |
 | **Rò rỉ lực ở thắt lưng (Fishtailing)** | Hông và chân vẫy sang trái–phải như đuôi cá | Tay vào nước vắt chéo trục giữa + Core lỏng | Vào nước thẳng trước vai + tập Bird Dog / Dead Bug khóa Core |
 | **Xoay ngược nhịp (Out-of-Sync)** | Đã kéo xong tay rồi hông mới bắt đầu xoay | Không kết nối nhịp chân đối bên với cú xoay hông | Tập Hip-Driven Single Arm với tốc độ chậm để khớp lại thời điểm |
 
@@ -120,16 +120,16 @@ Cơ lưng rộng (Lat) và nhóm cơ lõi–hông có tiết diện cơ lớn g�
 ## Chỉ Số Đo Lường (KPI)
 | Chỉ số (Metric) | Người mới | Trung cấp | Nâng cao (`< 1:30/100m`) |
 | :--- | :---: | :---: | :---: |
-| **Góc xoay vai / hông trung bình** | `< 20°` hoặc `> 60°` | `25–35°` | `30–45°` (đồng đều 2 bên) |
+| **Góc xoay vai / hông trung bình** | `< 20°` hoặc `  60°` | `25–35°` | `30–45°` (đồng đều 2 bên) |
 | **Độ lệch pha xoay Vai – Hông** | Mất đồng bộ rõ | `100–150 ms` | `< 80 ms` |
-| **Biên độ lắc ngang hông (Fishtailing)** | `> 20 cm` | `10–18 cm` | `< 8 cm` |
-| **Tỷ lệ chênh lệch DPS giữa tay trái & tay phải** | `> 15%` | `8–12%` | `< 5%` |
+| **Biên độ lắc ngang hông (Fishtailing)** | `  20 cm` | `10–18 cm` | `< 8 cm` |
+| **Tỷ lệ chênh lệch DPS giữa tay trái & tay phải** | `  15%` | `8–12%` | `< 5%` |
 
 ---
 
 ## Câu Hỏi Thường Gặp (FAQ)
 **1. Xoay hông nhiều có làm giảm tốc độ khi bơi nước rút (Sprint) không?**
-Ở cự ly Sprint 50m, xoay hông quá sâu (`> 45°`) sẽ tốn thêm thời gian chuyển pha và làm giảm tần suất sải tay (SPM). Do đó VĐV Sprint giữ góc xoay hông gọn (`25–35°`) nhưng tốc độ xoay góc ($\alpha_{\text{roll}}$) cực nhanh và sắc.
+Ở cự ly Sprint 50m, xoay hông quá sâu (`  45°`) sẽ tốn thêm thời gian chuyển pha và làm giảm tần suất sải tay (SPM). Do đó VĐV Sprint giữ góc xoay hông gọn (`25–35°`) nhưng tốc độ xoay góc ($\alpha_{\text{roll}}$) cực nhanh và sắc.
 
 **2. Tại sao tôi xoay hông bên thuận rất dễ nhưng bên nghịch (không thở) lại bị cứng?**
 Đa số người bơi thở 1 bên bị mất cân bằng độ linh hoạt cột sống ngực (*T-Spine*) và thói quen thần kinh. Hãy tập thở song phương (mỗi 3 sải) trong các bài bơi khởi động và tập **Single-Arm Drill** ưu tiên bên nghịch nhiều hơn 30%.

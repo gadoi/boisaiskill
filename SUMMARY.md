@@ -42,8 +42,11 @@
   - [Kích Hoạt Cơ Lõi & Liên Kết Hông–Vai (`Core Engagement`)](05-core/core-engagement.md)
 - **06. Xoay Thân (`Rotation`)**
   - [Xoay Trục Dọc 30–45° & Phối Hợp Chéo (`Body Rotation`)](06-rotation/body-rotation.md)
-- **07. Kỹ Thuật Thở (`Breathing`)**
+- **07. Kỹ Thuật Thở & Vận Hành Oxy (`Breathing & Oxygen`)**
   - [Kỹ Thuật Thở Hõm Sóng & Nhịp Thở Theo Tốc Độ (`Breathing Mechanics`)](07-breathing/breathing-mechanics.md)
+  - [Cách Vận Hành & Điều Tiết Oxy: Nuôi Não, Tim & Cơ Bắp (`Oxygen Physiology & Bohr Effect`)](07-breathing/oxygen-physiology-brain-heart-muscle.md)
+  - [Thở Cơ Hoành 360°, Chỉ Số BOLT Score & Luyện Cơ Hô Hấp (`Diaphragmatic & RMT`)](07-breathing/diaphragmatic-and-co2-tolerance.md)
+  - [Chiến Thuật Điều Tiết Oxy Theo Cự Ly & Hồi Phục Nhịp Thở (`Oxygen Pacing & Recovery`)](07-breathing/oxygen-pacing-and-recovery.md)
 - **08. Kỹ Thuật Chân (`Kicking`)**
   - [Chân 2 Nhịp — Đường Dài & Triathlon (`2-Beat Kick`)](08-kicking/two-beat-kick.md)
   - [Chân 4 Nhịp — Trung Bình & Chuyển Tốc (`4-Beat Kick`)](08-kicking/four-beat-kick.md)
@@ -135,7 +138,8 @@
   - [Bảng Chuẩn Pace, CSS, SWOLF & DPS Theo Tuổi/Giới/Chiều Cao (`Performance Benchmarks`)](benchmarks/performance-benchmarks.md)
 - **Ghi Chú Thực Chiến HLV (`coach-notes/`)**
   - [Kinh Nghiệm Sửa Lỗi Nhanh & Cá Nhân Hóa Giáo Án (`Coach Field Notes`)](coach-notes/field-notes.md)
-- **Nghiên Cứu, Dữ Liệu AI, Video, Hình Ảnh & Sơ Đồ**
+- **Nghiên Cứu, Thư Viện Sách, Dữ Liệu AI, Video, Hình Ảnh & Sơ Đồ**
+  - [Thư Viện 12 Cuốn Sách Kinh Điển Bơi & Hơi Thở (`Books Library`)](books/swimming-and-breathing-library.md)
   - [Tóm Tắt 10 Nghiên Cứu Khoa Học Nền Tảng (`Research Summaries`)](papers/research-summaries.md)
   - [Chuẩn Dữ Liệu Huấn Luyện AI (`Dataset Schema`)](datasets/dataset-schema.md)
   - [Danh Mục Video Tham Khảo Chuẩn (`Reference Video Catalog`)](videos/reference-video-catalog.md)

@@ -5,7 +5,7 @@ aliases: ["Trọng Tâm", "center-of-gravity-and-buoyancy"]
 
 # Trọng Tâm (COG) & Tâm Nổi (COB) — Bí Mật Giúp Hông Tự Nổi
 
-> **Thuộc phần:** `01-foundation/` | **Trình độ:** Cơ bản → Nâng cao | **Thời gian đọc:** ~11 phút
+  **Thuộc phần:** `01-foundation/` | **Trình độ:** Cơ bản → Nâng cao | **Thời gian đọc:** ~11 phút
 
 ## Tổng Quan (Overview)
 Hầu hết người bơi phong trào bị chìm chân không phải vì "đạp chân yếu", mà vì **sự lệch trục giữa Trọng tâm (Center of Gravity — COG) và Tâm nổi (Center of Buoyancy — COB)**. Khi hiểu cơ chế đòn bẩy nổi này, bạn có thể làm hông tự động nổi lên mặt nước mà gần như không tốn sức chân — mở khóa trạng thái bơi nhẹ, êm và lướt xa.
@@ -44,12 +44,12 @@ Sự khác biệt cấu trúc cơ thể giải thích vì sao một số ngườ
 
 ```mermaid
 flowchart LR
-    A["COB tại Ngực<br/>(Phao phổi hướng LÊN)"] --- B["Khoảng cách lệch d<br/>(Tạo ngẫu lực chìm chân)"]
-    B --- C["COG tại Hông<br/>(Trọng lực hướng XUỐNG)"]
-    D["Giải pháp cân bằng"] --> E["1. Thả đầu nhìn đáy<br/>(Hạ đòn bẩy trước)"]
-    D --> F["2. Giữ 1 tay vươn trước<br/>(Kéo COG tiến về COB)"]
-    D --> G["3. Siết nhẹ Core<br/>(Khóa thanh đòn thẳng)"]
-    E & F & G --> H["d → 0 : Hông tự nổi<br/>Thân ngang như thuyền kayak"]
+    A["COB tại Ngực<br/ (Phao phổi hướng LÊN)"] --- B["Khoảng cách lệch d<br/ (Tạo ngẫu lực chìm chân)"]
+    B --- C["COG tại Hông<br/ (Trọng lực hướng XUỐNG)"]
+    D["Giải pháp cân bằng"] --  E["1. Thả đầu nhìn đáy<br/ (Hạ đòn bẩy trước)"]
+    D --  F["2. Giữ 1 tay vươn trước<br/ (Kéo COG tiến về COB)"]
+    D --  G["3. Siết nhẹ Core<br/ (Khóa thanh đòn thẳng)"]
+    E & F & G --  H["d → 0 : Hông tự nổi<br/ Thân ngang như thuyền kayak"]
 ```
 
 ---
@@ -65,7 +65,7 @@ Khi $d_{\text{COB-COG}} \to 0$, bạn **không cần tốn 30–40% lượng oxy
 4. **Duy trì đối trọng phía trước**: Không rút cả hai tay về ngang hông cùng lúc; khi một tay đang đẩy kết thúc, tay kia phải đã vào nước và vươn dài phía trước.
 
 ![Sơ đồ bập bênh cân bằng giữa Tâm nổi COB tại ngực và Trọng tâm COG tại hông](../images/01-cog-cob-balance.png)
-<!-- IMAGE_PROMPT: Clean anatomical physics illustration comparing two underwater side views of a swimmer: Top shows head-up posture with wide horizontal gap between COB (chest, upward green arrow) and COG (hips, downward red arrow) causing legs to sink; Bottom shows head-down with one arm extended forward, aligning COB and COG so the body floats horizontally. -->
+<!-- IMAGE_PROMPT: Clean anatomical physics illustration comparing two underwater side views of a swimmer: Top shows head-up posture with wide horizontal gap between COB (chest, upward green arrow) and COG (hips, downward red arrow) causing legs to sink; Bottom shows head-down with one arm extended forward, aligning COB and COG so the body floats horizontally. -- 
 
 ### Mẹo Nâng Cao (Advanced Tips)
 - **Kiểm tra tác động của nhịp thở lên COB**: Nếu bạn thở ra liên tục dưới nước, thể tích khí trong phổi giảm dần một cách mượt mà, giúp ngực không bị "bồng bềnh" quá mức và giữ hông ổn định hơn hẳn so với thói quen nín hơi.
@@ -90,7 +90,7 @@ Khi $d_{\text{COB-COG}} \to 0$, bạn **không cần tốn 30–40% lượng oxy
 - **Điểm khớp cần trích xuất (Keypoints):** Tai (`ear`), Vai (`shoulder`), Hông (`hip`), Gối (`knee`), Cổ chân (`ankle`).
 - **Ngưỡng phát hiện lỗi tự động:**
   - **Đạt chuẩn:** Độ sâu tâm hông cách mặt nước `15–25 cm`; góc tạo bởi đường thẳng `vai → cổ chân` so với mặt nước `< 5°`.
-  - **Cảnh báo lỗi:** Độ sâu cổ chân lớn hơn độ sâu vai `> 30 cm` (chỉ báo chìm chân rõ rệt); góc đầu ngẩng `> 20°` so với trục cột sống ngực.
+  - **Cảnh báo lỗi:** Độ sâu cổ chân lớn hơn độ sâu vai `  30 cm` (chỉ báo chìm chân rõ rệt); góc đầu ngẩng `  20°` so với trục cột sống ngực.
 
 ---
 
@@ -117,9 +117,9 @@ Khi $d_{\text{COB-COG}} \to 0$, bạn **không cần tốn 30–40% lượng oxy
 | Chỉ số (Metric) | Người mới | Trung cấp | Nâng cao (`< 1:30/100m`) |
 | :--- | :---: | :---: | :---: |
 | **Góc nghiêng trục cơ thể (Vai → Cổ chân)** | `12–20°` | `6–10°` | `0–5°` |
-| **Chênh lệch độ sâu Vai – Cổ chân** | `> 35 cm` | `20–30 cm` | `< 18 cm` |
+| **Chênh lệch độ sâu Vai – Cổ chân** | `  35 cm` | `20–30 cm` | `< 18 cm` |
 | **Tỷ lệ thời gian có ≥ 1 tay ở vùng Front-Quadrant** | `< 50%` | `60–75%` | `75–85%` |
-| **Thời gian nổi ngang không đập chân (vươn tay)** | `< 5 giây` | `5–10 giây` | `> 10 giây` |
+| **Thời gian nổi ngang không đập chân (vươn tay)** | `< 5 giây` | `5–10 giây` | `  10 giây` |
 
 ---
 
