@@ -1,8 +1,8 @@
 # 🏊 Làm Chủ Bơi Sải Hiện Đại (`Freestyle Swimming Mastery`)
 
 [![Trạng Thái](https://img.shields.io/badge/Tiến_Độ-12%2F12_Phase_(100%25)-009688?style=for-the-badge)](TASKS.md)
-[![Dung Lượng](https://img.shields.io/badge/Nội_Dung-~148.000_Từ_(79+_File)-0288D1?style=for-the-badge)](SUMMARY.md)
-[![Trực Quan](https://img.shields.io/badge/Sơ_Đồ-71_Mermaid_+_12_Ảnh_PNG-2E7D32?style=for-the-badge)](images/README.md)
+[![Dung Lượng](https://img.shields.io/badge/Nội_Dung-~179.000_Từ_(88_File)-0288D1?style=for-the-badge)](SUMMARY.md)
+[![Trực Quan](https://img.shields.io/badge/Sơ_Đồ-71_Mermaid_+_27_Ảnh_PNG-2E7D32?style=for-the-badge)](images/README.md)
 [![Nền Tảng](https://img.shields.io/badge/Xuất_Bản-Obsidian_%7C_MkDocs_%7C_GitHub_Pages-5E35B1?style=for-the-badge)](Home.md)
 
 > **Bộ sách chuyên khảo & Cơ sở tri thức Markdown (AI-Ready Knowledge Base) về Bơi Sải Hiện Đại bằng Tiếng Việt (kèm chú thích thuật ngữ Tiếng Anh chuẩn quốc tế).**  
@@ -28,19 +28,21 @@ flowchart LR
 
 ---
 
-## 2. Xem Trước Bộ 12 Hình Minh Họa Cơ Sinh Học & Bài Tập (PNG)
+## 2. Xem Trước Bộ 27 Hình Minh Họa Cơ Sinh Học, Hô Hấp & Bơi Ếch (PNG)
 
-Toàn bộ các kỹ thuật cốt lõi và bài tập (Drills) đều có sơ đồ trực quan độ phân giải cao trong [Thư Viện Hình Minh Họa (`images/`)](images/README.md):
+Toàn bộ các kỹ thuật cốt lõi (Bơi Sải, Vận Hành Oxy, Bơi Ếch hiện đại và Bài tập Drills) đều có sơ đồ trực quan độ phân giải cao trong [Thư Viện Hình Minh Họa (`images/`)](images/README.md):
 
-| Tư Thế Thân Ngang (`< 5°`) | Dựng Cẳng Tay Sớm (`EVF 110°`) |
+| Cân Bằng COB/COG & Tư Thế Thân Ngang | Dựng Cẳng Tay Sớm (`EVF 110°`) |
 | :---: | :---: |
-| ![Tư thế thân ngang chuẩn](images/04-body-position-alignment.png) | ![Dựng cẳng tay sớm EVF](images/09-evf-high-elbow-catch.png) |
-| **Thở Hõm Sóng Mũi (*One-Goggle*)** | **Đạp Chân Roi Da Từ Hông (`6-Beat`)** |
-| ![Kỹ thuật thở hõm sóng mũi](images/07-breathing-bow-wave.png) | ![Kỹ thuật đạp chân roi da](images/08-six-beat-kick-whip.png) |
-| **Bài Tập 6-Kick Switch (`45°`)** | **Phân Tích Khung Xương AI (*Pose Detection*)** |
-| ![Bài tập 6-Kick Switch](images/17-drill-6-kick-switch.png) | ![Phân tích khung xương AI dưới nước](images/20-ai-pose-keypoints.png) |
+| ![Sơ đồ cân bằng COB vs COG](images/01-cog-cob-balance.png) | ![Dựng cẳng tay sớm EVF](images/09-evf-high-elbow-catch.png) |
+| **Vận Hành Oxy: Phổi → Não–Tim–Cơ** | **Thở Cơ Hoành 360° vs Thở Ngực Nông** |
+| ![Vận hành Oxy khi bơi](images/07-oxygen-brain-heart-muscle.png) | ![Thở cơ hoành 360 độ](images/07-diaphragmatic-360-breathing.png) |
+| **Vào Nước Xỏ Kim (`11h–1h`)** | **Đường Cong Tăng Tốc Pull–Push** |
+| ![Vào nước xỏ kim 11h-1h](images/09-hand-entry-mail-slot.png) | ![Đường cong tăng tốc Pull-Push](images/10-pull-push-acceleration.png) |
+| **Quỹ Đạo Tay Bơi Ếch Hình Trái Tim** | **5 Bước Kéo Ngầm Bơi Ếch (*Pullout*)** |
+| ![Quỹ đạo tay bơi ếch](images/25-breaststroke-arm-phases.png) | ![5 bước kéo ngầm bơi ếch](images/25-breaststroke-pullout.png) |
 
-*(Còn 6 hình minh họa chi tiết khác về **Streamline sâu 0.6m**, **3-Position Sculling**, **Fingertip Drag**, **Wide Catch-Up**, **Flip Turn 4 bước** và **Dryland Core 4 trụ cột** tại [images/README.md](images/README.md)).*
+*(Xem đầy đủ toàn bộ **27 hình minh họa PNG** bao gồm **Chuỗi truyền lực**, **Góc xoay 30–45°**, **Cổ chân 175°**, **Dolphin Kick**, **Open Water**, **Whip Kick**, **6-Kick Switch**, **Sculling**, **Flip Turn** và **AI Pose Detection** tại [images/README.md](images/README.md)).*
 
 ---
 
