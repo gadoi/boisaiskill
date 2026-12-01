@@ -1,15 +1,15 @@
 ---
-title: "Thư Viện 12 Cuốn Sách Kinh Điển Về Bơi Lội & Khoa Học Hơi Thở"
-aliases: ["Thư Viện Sách Bơi Lội", "12 Cuốn Sách Bơi Và Hơi Thở", "swimming-and-breathing-library"]
+title: "Thư Viện 16 Cuốn Sách Kinh Điển Về Bơi Sải, Bơi Ếch & Khoa Học Hơi Thở"
+aliases: ["Thư Viện Sách Bơi Lội", "16 Cuốn Sách Bơi Và Hơi Thở", "12 Cuốn Sách Bơi Và Hơi Thở", "swimming-and-breathing-library"]
 ---
 
-# Thư Viện 12 Cuốn Sách Kinh Điển Về Bơi Lội & Khoa Học Hơi Thở
+# Thư Viện 16 Cuốn Sách Kinh Điển Về Bơi Sải, Bơi Ếch & Khoa Học Hơi Thở
 
-> **Thuộc phần:** `books/` | **Nguồn tham khảo gốc:** Kho tài liệu học tập cá nhân (`D:\2026\HOCTAP\Swiming`) | **Mục đích:** Tóm tắt tinh hoa cốt lõi & cách ứng dụng trực tiếp từng cuốn sách vào hành trình chinh phục `< 1:30/100m`
+> **Thuộc phần:** `books/` | **Nguồn tham khảo gốc:** Kho tài liệu học tập cá nhân (`D:\2026\HOCTAP\Swiming` & `D:\2026\HOCTAP\Swiming\Boi ech`) | **Mục đích:** Tóm tắt tinh hoa cốt lõi & cách ứng dụng trực tiếp từng cuốn sách vào hành trình làm chủ Bơi Sải & Bơi Ếch
 
 ## Tổng Quan (Overview)
 
-Bộ tri thức `Freestyle Swimming Mastery` (`swim-book`) được xây dựng trên nền tảng tổng hợp tinh hoa từ **12 cuốn sách kinh điển hàng đầu thế giới** — chia cân bằng thành **6 cuốn chuyên sâu về Hơi thở, Oxy & Cơ hô hấp** và **6 cuốn chuyên sâu về Kỹ thuật, Giải phẫu & Huấn luyện Bơi lội hiện đại**. Trang này đóng vai trò bản đồ tra cứu giúp bạn biết chính xác *cuốn nào giải quyết vấn đề gì* và *áp dụng trực tiếp vào chương nào trong bộ sách này*.
+Bộ tri thức `Freestyle Swimming Mastery` (`swim-book`) được xây dựng trên nền tảng tổng hợp tinh hoa từ **16 cuốn sách kinh điển hàng đầu thế giới** — chia thành **6 cuốn chuyên sâu về Hơi thở & Oxy**, **6 cuốn chuyên sâu về Bơi sải & Giải phẫu** và **4 cuốn chuyên sâu về Bơi ếch & Hệ thống bài tập (Drills)**.
 
 ---
 
@@ -36,6 +36,17 @@ Bộ tri thức `Freestyle Swimming Mastery` (`swim-book`) được xây dựng 
 | **10** | ***Swimming Anatomy***<br/>*Ian McLeod* | Minh họa giải phẫu chi tiết từng nhóm cơ tham gia mỗi pha bơi (Core, Lats, Rotator Cuff, Glutes) và hệ thống bài tập cạn Dryland chuẩn xác. | Nền tảng toàn bộ phần [Sức Mạnh Cạn Dryland](../18-strength/dryland-programs.md) và [Độ Linh Hoạt Mobility](../19-mobility/shoulder-thoracic-ankle-mobility.md). |
 | **11** | ***Triathlon Swimming Made Easy (Total Immersion)***<br/>*Terry Laughlin* | Triết lý ưu tiên cân bằng nổi (*Balance → Streamline → Propulsion*), *Press the T*, *6-Kick Switch* và tiết kiệm năng lượng tối đa cho bơi đường dài. | Lộ trình hoàn hảo cho người mới và Triathlete giảm 50% lực cản nước trước khi tăng lực kéo. → Xem [Trọng Tâm & Tâm Nổi](../01-foundation/center-of-gravity-and-buoyancy.md) |
 | **12** | ***Survival Swimming***<br/>*Sam Fury* | Kỹ năng sinh tồn trong nước sâu, nổi thả lỏng tiết kiệm oxy tối đa, chống hoảng loạn và xử lý dòng chảy/sóng bất ngờ ngoài tự nhiên. | Bổ sung nền tảng an toàn, bản lĩnh tâm lý và bài tập *Back-Float Panic Reset* cho bơi biển / Open Water. → Xem [Open Water Skills](../15-open-water/open-water-skills.md) |
+
+---
+
+## Nhóm C — 4 Cuốn Sách Chuyên Sâu Về Bơi Ếch & Hệ Thống Bài Tập (`Boi ech/`)
+
+| # | Tên Sách & Tác Giả | Tinh Hoa Cốt Lõi | Ứng Dụng Trực Tiếp Vào Chương Bơi Ếch (`25-breaststroke/`) |
+| :-: | :--- | :--- | :--- |
+| **13** | ***BREASTSTROKE: Competitive Swimming Drills (Over 60 Drills)*** | Hơn 60 bài tập bơi ếch phân loại chi tiết theo Tay, Chân, Phối hợp nhịp, Sóng thân và Pullout dành cho cả HLV và người bơi. | Nguồn cốt lõi xây dựng hệ thống 12 bài Drill đặc trị, *Heel-Touch Kick*, *Narrow-Knee* và *2-Kick 1-Pull*. → Xem [Pullout & 12+ Drills](../25-breaststroke/underwater-pullout-and-drills.md) |
+| **14** | ***Swim Speed Strokes for Swimmers and Triathletes***<br/>*Sheila Taormina* | Giải mã nguyên lý ôm nước tốc độ cao và đường kéo tay gọn trước ngực (*Outsweep → EVF → Insweep → Shoot*) cho cả 4 kiểu bơi. | Nền tảng cơ sinh học của [Kỹ Thuật Tay Bơi Ếch](../25-breaststroke/arm-stroke-and-sculling.md) & [Tổng Quan Bơi Ếch](../25-breaststroke/overview-and-biomechanics.md). |
+| **15** | ***Swimming: Technique, Training, Competition Strategy***<br/>*Alan Lynn* | Hệ thống chuẩn Olympic về **Bơi ếch lượn sóng (*Wave Action*)**, nhịp phối hợp `Kéo – Thở – Đạp – Lướt`, góc nhìn `45°` và chiến thuật thi đấu. | Chuyển thể trực tiếp vào [Sóng Thân, Thở & Nhịp Phối Hợp](../25-breaststroke/body-wave-breathing-and-timing.md). |
+| **16** | ***The Swimming Drill Book***<br/>*Ruben Guzman* | Bách khoa toàn thư bài tập chuẩn hóa với mô tả từng bước, cảm giác nước (*Cues*) và cách sửa lỗi cho từng pha tay–chân–thở. | Bổ sung cấu trúc bài tập *Kick on Back*, *Breaststroke Pull + Flutter/Dolphin Kick* và *Vertical Breaststroke Kick*. → Xem [Whip Kick & Bảo Vệ Gối](../25-breaststroke/whip-kick-and-knee-safety.md) |
 
 ---
 

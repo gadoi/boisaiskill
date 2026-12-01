@@ -65,7 +65,8 @@ Xem mục lục chi tiết toàn bộ **24 chương chuyên khảo + 8 kho tri t
 2. **Phần II — Kỹ Thuật Cốt Lõi (`04` → `11`):** Tư thế thân ngang, Streamline, Cân bằng & Trượt, Kích hoạt Core, Xoay trục dọc `30–45°`, Kỹ thuật thở, Chân `2/4/6-Beat` + Cổ chân + Dolphin Kick, Vào nước "xỏ kim", EVF, Kéo–Đẩy và Rút tay thả lỏng.
 3. **Phần III — Hiệu Suất, Thi Đấu & VĐV Olympic (`12` → `16`, `athletes/`):** Nhịp điệu Front-Quadrant (`IdC`), DPS, Stroke Count, Tempo (`SPM`), SWOLF/CSS, Open Water, Starts & Flip Turns, cùng hồ sơ phân tích **Caeleb Dressel, David Popovici, Katie Ledecky, Ian Thorpe, Sun Yang**.
 4. **Phần IV — Hệ Thống Bài Tập, Tập Cạn & Giáo Án 24 Tuần (`17` → `19`, `22`):** Hệ thống Total Immersion / SwimSmooth / Olympic, 9 Drill kinh điển, Dryland Core/Lat/Mobility và **Giáo án 24 tuần đầy đủ cho 4 lịch tập (3, 4, 5, 6 buổi/tuần)**.
-5. **Phần V — Phân Tích AI, Video, Checklists & Phụ Lục (`20`, `21`, `23`, `24`, `papers/`, `benchmarks/`, `coach-notes/`):** Pose Detection, Dataset Schema, Bảng tự chấm 100 điểm, Bảng chuẩn theo tuổi/giới/chiều cao, Tóm tắt 10 nghiên cứu khoa học và [Bảng Thuật Ngữ Song Ngữ Anh–Việt](24-appendix/glossary.md).
+5. **Phần V — Phân Tích AI, Video, Checklists & Phụ Lục (`20`, `21`, `23`, `24`, `books/`, `papers/`, `benchmarks/`, `coach-notes/`):** Pose Detection, Dataset Schema, Bảng tự chấm 100 điểm, Bảng chuẩn theo tuổi/giới/chiều cao, **Thư viện 16 cuốn sách kinh điển**, Tóm tắt 10 nghiên cứu khoa học và [Bảng Thuật Ngữ Song Ngữ Anh–Việt](24-appendix/glossary.md).
+6. **Phần VI — Chương Mở Rộng Chuyên Sâu: Bơi Ếch Hiện Đại (`25-breaststroke/`):** Sóng thân (*Wave Action*), Kỹ thuật tay *Outsweep → EVF → Insweep → Shoot*, Chân ếch *Whip Kick* bảo vệ khớp gối, Nhịp vàng `Kéo – Thở – Đạp – Lướt`, Kỹ thuật ngầm *Underwater Pullout* & Hệ thống 12+ bài tập Drills.
 
 ---
 

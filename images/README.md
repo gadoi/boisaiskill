@@ -19,6 +19,8 @@ Thư mục này lưu trữ bộ **12 hình minh họa cơ sinh học, thủy đ�
 | 10 | [17-drill-6-kick-switch.png](17-drill-6-kick-switch.png) | **Bài tập (Drill)** | [6-Kick Switch](../17-drills/six-kick-switch.md) | Chuỗi 3 bước lướt nghiêng `45°` (6 nhịp) → bật xoay hông Switch → khóa nghiêng đối diện |
 | 11 | [18-core-training-4pillars.png](18-core-training-4pillars.png) | **Dryland Core** | [Core Training](../18-strength/core-training.md) | 4 bài tập Core chức năng: *Dead Bug, Hollow Body Streamline, Side Plank Rotation, Band Pallof Press* |
 | 12 | [20-ai-pose-keypoints.png](20-ai-pose-keypoints.png) | **AI & Video** | [Pose & Joint Angle](../20-ai-analysis/pose-and-joint-angle.md) | Khung xương AI Pose Detection đo góc EVF (`112°`), góc thân (`3.5°`), góc gối (`158°`) & cổ chân (`174°`) |
+| 14 | [25-breaststroke-timing-cycle.png](25-breaststroke-timing-cycle.png) | **Bơi Ếch (Nhịp)** | [Tổng Quan & Nhịp Phối Hợp Bơi Ếch](../25-breaststroke/body-wave-breathing-and-timing.md) | Chuỗi 4 pha phối hợp vàng `Kéo → Thở (45°) → Phóng & Đạp → Lướt` & sóng thân hiện đại |
+| 15 | [25-breaststroke-whip-kick.png](25-breaststroke-whip-kick.png) | **Bơi Ếch (Chân)** | [Whip Kick & Bảo Vệ Khớp Gối](../25-breaststroke/whip-kick-and-knee-safety.md) | Giải phẫu Whip Kick gối hẹp bảo vệ dây chằng MCL so với lỗi mở gối rộng Wedge Kick |
 
 ## Mở Rộng Thêm Hình Minh Họa
 

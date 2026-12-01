@@ -134,7 +134,13 @@ nav:
       - Khối 4 - Tuần 13-16 (Ngưỡng CSS & DPS): 22-training-plan/weeks-13-16.md
       - Khối 5 - Tuần 17-20 (Tốc Độ & VO2max): 22-training-plan/weeks-17-20.md
       - Khối 6 - Tuần 21-24 (Giảm Tải Taper & < 1:30): 22-training-plan/weeks-21-24.md
-  - VI. AI, Bảng Kiểm & Phụ Lục:
+  - VI. Bơi Ếch Chuyên Sâu (Breaststroke):
+      - 25. Tổng Quan & Sóng Thân (Wave Action): 25-breaststroke/overview-and-biomechanics.md
+      - 25. Kỹ Thuật Tay (Outsweep, EVF, Insweep & Shoot): 25-breaststroke/arm-stroke-and-sculling.md
+      - 25. Kỹ Thuật Chân (Whip Kick & Bảo Vệ Gối): 25-breaststroke/whip-kick-and-knee-safety.md
+      - 25. Thân Sóng, Thở & Nhịp Phối Hợp Vàng: 25-breaststroke/body-wave-breathing-and-timing.md
+      - 25. Kéo Ngầm Pullout & Hệ Thống 12+ Bài Tập: 25-breaststroke/underwater-pullout-and-drills.md
+  - VII. AI, Bảng Kiểm & Phụ Lục:
       - Nhận Diện Khung Xương & Góc Khớp (AI Pose): 20-ai-analysis/pose-and-joint-angle.md
       - Nhận Diện Sải Tay, Chân & Thở (AI Events): 20-ai-analysis/stroke-kick-breathing-detection.md
       - Quy Trình Quay Video 4 Góc (Video Workflow): 21-video-analysis/filming-and-annotation-workflow.md

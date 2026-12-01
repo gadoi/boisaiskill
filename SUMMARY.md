@@ -126,6 +126,17 @@
 
 ---
 
+## Phần VI — Chương Mở Rộng Chuyên Sâu: Bơi Ếch Hiện Đại (`25-breaststroke/`)
+
+- **25. Kỹ Năng Bơi Ếch Hiện Đại (`Modern Breaststroke`)**
+  - [Tổng Quan Bơi Ếch Hiện Đại: Sóng Thân & Giảm Lực Cản (`Wave Action`)](25-breaststroke/overview-and-biomechanics.md)
+  - [Kỹ Thuật Tay Bơi Ếch: Outsweep, EVF, Insweep & Shoot (`Arm Stroke`)](25-breaststroke/arm-stroke-and-sculling.md)
+  - [Kỹ Thuật Chân Ếch Whip Kick & Bảo Vệ Khớp Gối (`Whip Kick & Knee Safety`)](25-breaststroke/whip-kick-and-knee-safety.md)
+  - [Sóng Thân, Kỹ Thuật Thở & Nhịp Phối Hợp Vàng (`Body Wave & Timing`)](25-breaststroke/body-wave-breathing-and-timing.md)
+  - [Kỹ Thuật Ngầm Pullout & Hệ Thống 12+ Bài Tập (`Pullout & Drills`)](25-breaststroke/underwater-pullout-and-drills.md)
+
+---
+
 ## Kho Tri Thức Mở Rộng (`Knowledge Base`)
 
 - **Phân Tích VĐV Olympic (`athletes/`)**

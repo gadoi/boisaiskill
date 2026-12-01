@@ -11,9 +11,10 @@
 | Khu vực | Tài liệu mở ngay | Mô tả |
 | :--- | :--- | :--- |
 | **Thực chiến tại hồ** | [skill.md](skill.md) | Tóm tắt 1 trang ôn nhanh trước khi xuống nước |
-| **Mục lục toàn sách** | [SUMMARY.md](SUMMARY.md) | 24 chương chuyên khảo + 9 kho Knowledge Base (~155.000 từ) |
+| **Mục lục toàn sách** | [SUMMARY.md](SUMMARY.md) | 25 chương chuyên khảo (Bơi Sải + Bơi Ếch) + 9 kho Knowledge Base (~178.000 từ) |
+| **Chuyên đề Bơi Ếch Hiện Đại** | [25-breaststroke/overview-and-biomechanics.md](25-breaststroke/overview-and-biomechanics.md) | Trọn bộ 5 chương: Sóng thân, Tay EVF, Whip Kick bảo vệ gối, Thở & Pullout 12+ Drills |
 | **Chuyên đề Hơi thở & Oxy** | [07-breathing/oxygen-physiology-brain-heart-muscle.md](07-breathing/oxygen-physiology-brain-heart-muscle.md) | Cách vận hành Oxy nuôi Não, Tim & Cơ bắp, Hiệu ứng Bohr & BOLT Score |
-| **Thư viện 12 cuốn sách** | [books/swimming-and-breathing-library.md](books/swimming-and-breathing-library.md) | Tổng hợp tinh hoa 12 cuốn sách kinh điển về Bơi & Hơi thở |
+| **Thư viện 16 cuốn sách** | [books/swimming-and-breathing-library.md](books/swimming-and-breathing-library.md) | Tổng hợp tinh hoa 16 cuốn sách kinh điển về Bơi Sải, Bơi Ếch & Hơi thở |
 | **Tra cứu lỗi → Drill** | [24-appendix/drills-index.md](24-appendix/drills-index.md) | Bảng tra ngược 20 lỗi kỹ thuật → Drill đặc trị |
 | **Thuật ngữ Anh–Việt** | [24-appendix/glossary.md](24-appendix/glossary.md) | Chuẩn hóa 6 nhóm thuật ngữ bơi sải quốc tế |
 | **Giáo án 24 tuần** | [22-training-plan/overview-and-css-testing.md](22-training-plan/overview-and-css-testing.md) | Lộ trình 6 Block cho lịch 3, 4, 5 & 6 buổi/tuần |
