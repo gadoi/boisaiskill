@@ -140,7 +140,13 @@ nav:
       - 25. Kỹ Thuật Chân (Whip Kick & Bảo Vệ Gối): 25-breaststroke/whip-kick-and-knee-safety.md
       - 25. Thân Sóng, Thở & Nhịp Phối Hợp Vàng: 25-breaststroke/body-wave-breathing-and-timing.md
       - 25. Kéo Ngầm Pullout & Hệ Thống 12+ Bài Tập: 25-breaststroke/underwater-pullout-and-drills.md
-  - VII. AI, Bảng Kiểm & Phụ Lục:
+  - VII. Bơi Sải Sprint & Marathon:
+      - 26. Cơ Sinh Học Sprint vs Marathon: 26-freestyle-sprint-and-marathon/sprint-vs-marathon-biomechanics.md
+      - 26. Cơ Core & Hệ Truyền Lực Theo Cự Ly: 26-freestyle-sprint-and-marathon/core-power-and-kinetic-engine.md
+      - 26. Hơi Thở & Vận Hành Oxy (Sprint vs Marathon): 26-freestyle-sprint-and-marathon/breathing-and-oxygen-mastery.md
+      - 26. Chiến Thuật Marathon (Pacing, Gel & Sóng): 26-freestyle-sprint-and-marathon/marathon-pacing-fueling-and-open-water.md
+      - 26. Drills & 2 Giáo Án 8 Tuần (Sprint & Marathon): 26-freestyle-sprint-and-marathon/sprint-and-marathon-workouts-drills.md
+  - VIII. AI, Bảng Kiểm & Phụ Lục:
       - Nhận Diện Khung Xương & Góc Khớp (AI Pose): 20-ai-analysis/pose-and-joint-angle.md
       - Nhận Diện Sải Tay, Chân & Thở (AI Events): 20-ai-analysis/stroke-kick-breathing-detection.md
       - Quy Trình Quay Video 4 Góc (Video Workflow): 21-video-analysis/filming-and-annotation-workflow.md

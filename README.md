@@ -1,8 +1,8 @@
 # 🏊 Làm Chủ Bơi Sải Hiện Đại (`Freestyle Swimming Mastery`)
 
 [![Trạng Thái](https://img.shields.io/badge/Tiến_Độ-12%2F12_Phase_(100%25)-009688?style=for-the-badge)](TASKS.md)
-[![Dung Lượng](https://img.shields.io/badge/Nội_Dung-~179.000_Từ_(88_File)-0288D1?style=for-the-badge)](SUMMARY.md)
-[![Trực Quan](https://img.shields.io/badge/Sơ_Đồ-71_Mermaid_+_27_Ảnh_PNG-2E7D32?style=for-the-badge)](images/README.md)
+[![Dung Lượng](https://img.shields.io/badge/Nội_Dung-~186.000_Từ_(93+_File)-0288D1?style=for-the-badge)](SUMMARY.md)
+[![Trực Quan](https://img.shields.io/badge/Sơ_Đồ-74_Mermaid_+_33_Ảnh_PNG-2E7D32?style=for-the-badge)](images/README.md)
 [![Nền Tảng](https://img.shields.io/badge/Xuất_Bản-Obsidian_%7C_MkDocs_%7C_GitHub_Pages-5E35B1?style=for-the-badge)](Home.md)
 
 > **Bộ sách chuyên khảo & Cơ sở tri thức Markdown (AI-Ready Knowledge Base) về Bơi Sải Hiện Đại bằng Tiếng Việt (kèm chú thích thuật ngữ Tiếng Anh chuẩn quốc tế).**  
@@ -69,6 +69,7 @@ Xem mục lục chi tiết toàn bộ **24 chương chuyên khảo + 8 kho tri t
 4. **Phần IV — Hệ Thống Bài Tập, Tập Cạn & Giáo Án 24 Tuần (`17` → `19`, `22`):** Hệ thống Total Immersion / SwimSmooth / Olympic, 9 Drill kinh điển, Dryland Core/Lat/Mobility và **Giáo án 24 tuần đầy đủ cho 4 lịch tập (3, 4, 5, 6 buổi/tuần)**.
 5. **Phần V — Phân Tích AI, Video, Checklists & Phụ Lục (`20`, `21`, `23`, `24`, `books/`, `papers/`, `benchmarks/`, `coach-notes/`):** Pose Detection, Dataset Schema, Bảng tự chấm 100 điểm, Bảng chuẩn theo tuổi/giới/chiều cao, **Thư viện 16 cuốn sách kinh điển**, Tóm tắt 10 nghiên cứu khoa học và [Bảng Thuật Ngữ Song Ngữ Anh–Việt](24-appendix/glossary.md).
 6. **Phần VI — Chương Mở Rộng Chuyên Sâu: Bơi Ếch Hiện Đại (`25-breaststroke/`):** Sóng thân (*Wave Action*), Kỹ thuật tay *Outsweep → EVF → Insweep → Shoot*, Chân ếch *Whip Kick* bảo vệ khớp gối, Nhịp vàng `Kéo – Thở – Đạp – Lướt`, Kỹ thuật ngầm *Underwater Pullout* & Hệ thống 12+ bài tập Drills.
+7. **Phần VII — Module Bơi Sải Chuyên Sâu: Nước Rút (`Sprint`) & Bơi Marathon (`26-freestyle-sprint-and-marathon/`):** Đối chiếu cơ sinh học *Shoulder-Driven* vs *Hip-Driven*, Cơ Core khóa trụ vs đàn hồi, Hơi thở & Vận hành Oxy, Chiến thuật Marathon (*Negative Split*, tiếp Gel/Điện giải, *Drafting*) & 2 Giáo án 8 tuần kèm 6 hình PNG chuẩn MIT.
 
 ---
 

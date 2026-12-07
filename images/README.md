@@ -1,8 +1,8 @@
 # Thư Viện Hình Minh Họa Kỹ Thuật & Bài Tập (`images/`)
 
-Thư mục này lưu trữ bộ **27 hình minh họa cơ sinh học, thủy động lực học, sinh lý hô hấp và bài tập chuẩn sách kỹ thuật MIT** (định dạng PNG độ phân giải cao, tỷ lệ `16:9`) được nhúng trực tiếp vào các chương của `Freestyle Swimming Mastery` (`swim-book`).
+Thư mục này lưu trữ bộ **33 hình minh họa cơ sinh học, thủy động lực học, sinh lý hô hấp và bài tập chuẩn sách kỹ thuật MIT** (định dạng PNG độ phân giải cao, tỷ lệ `16:9`) được nhúng trực tiếp vào các chương của `Freestyle Swimming Mastery` (`swim-book`).
 
-## Danh Sách 27 Hình Minh Họa Đã Hoàn Thiện
+## Danh Sách 33 Hình Minh Họa Đã Hoàn Thiện
 
 | # | File ảnh | Nhóm kỹ thuật | Chương sử dụng | Nội dung trực quan |
 | :-: | :--- | :--- | :--- | :--- |
@@ -33,6 +33,12 @@ Thư mục này lưu trữ bộ **27 hình minh họa cơ sinh học, thủy đ�
 | 25 | [25-breaststroke-whip-kick.png](25-breaststroke-whip-kick.png) | **Bơi Ếch (Chân)** | [Whip Kick & Bảo Vệ Khớp Gối](../25-breaststroke/whip-kick-and-knee-safety.md) | Giải phẫu Whip Kick gối hẹp bảo vệ dây chằng MCL so với lỗi mở gối rộng Wedge Kick |
 | 26 | [25-breaststroke-timing-cycle.png](25-breaststroke-timing-cycle.png) | **Bơi Ếch (Nhịp)** | [Sóng Thân, Hô Hấp & Nhịp Phối Hợp](../25-breaststroke/body-wave-breathing-and-timing.md) | Chuỗi 4 pha phối hợp vàng `Kéo → Thở (45°) → Phóng & Đạp → Lướt` & sóng thân hiện đại |
 | 27 | [25-breaststroke-pullout.png](25-breaststroke-pullout.png) | **Bơi Ếch (Ngầm)** | [Kéo Ngầm Pullout & Drills](../25-breaststroke/underwater-pullout-and-drills.md) | 5 bước *Underwater Breaststroke Pullout* chuẩn luật World Aquatics sâu `0.8 m` vượt mốc `10 m` |
+| 28 | [26-sprint-vs-marathon-mechanics.png](26-sprint-vs-marathon-mechanics.png) | **Sprint vs Marathon** | [Cơ Sinh Học Sprint vs Marathon](../26-freestyle-sprint-and-marathon/sprint-vs-marathon-biomechanics.md) | Đối chiếu *Shoulder-Driven* (`95+ SPM`, *Superposition*) vs *Hip-Driven* (`65–75 SPM`, lướt dài) |
+| 29 | [26-sprint-straight-arm-recovery.png](26-sprint-straight-arm-recovery.png) | **Rút Tay Sprint/Marathon** | [Cơ Sinh Học Sprint vs Marathon](../26-freestyle-sprint-and-marathon/sprint-vs-marathon-biomechanics.md) | Pha rút tay thẳng tốc độ cao (*Straight-Arm Windmill*) vs khuỷu cao thả lỏng (*High-Elbow*) |
+| 30 | [26-sprint-vs-marathon-core-kick.png](26-sprint-vs-marathon-core-kick.png) | **Core & Nhịp Chân** | [Cơ Core & Hệ Truyền Lực](../26-freestyle-sprint-and-marathon/core-power-and-kinetic-engine.md) | Core khóa trụ chống xoắn + `6-Beat Kick` (Sprint) vs Core đàn hồi xoay hông + `2-Beat Kick` (Marathon) |
+| 31 | [26-breathing-sprint-vs-marathon.png](26-breathing-sprint-vs-marathon.png) | **Hơi Thở & Oxy** | [Hơi Thở & Vận Hành Oxy](../26-freestyle-sprint-and-marathon/breathing-and-oxygen-mastery.md) | Thở tối thiểu `0–2 nhịp/50m` (Sprint) vs Thở song phương `2-3-2` cơ hoành Zone 2 (Marathon) |
+| 32 | [26-marathon-pacing-fueling-timeline.png](26-marathon-pacing-fueling-timeline.png) | **Chiến Thuật Marathon** | [Chiến Thuật Marathon](../26-freestyle-sprint-and-marathon/marathon-pacing-fueling-and-open-water.md) | Đường bơi `5–10km`: *Negative Split*, núp dòng *Drafting*, tiếp Gel/Điện giải mỗi `30 phút` |
+| 33 | [26-sprint-marathon-drills-board.png](26-sprint-marathon-drills-board.png) | **Drills Sprint/Marathon** | [Drills & Giáo Án 8 Tuần](../26-freestyle-sprint-and-marathon/sprint-and-marathon-workouts-drills.md) | 4 bài tập đặc trị: *Head-Up Burst, Short-Fin Overspeed, 2-Beat Hip-Snap, Sighting-to-Breath* |
 
 ## Mở Rộng Thêm Hình Minh Họa
 

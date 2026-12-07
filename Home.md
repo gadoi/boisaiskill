@@ -11,7 +11,8 @@
 | Khu vực | Tài liệu mở ngay | Mô tả |
 | :--- | :--- | :--- |
 | **Thực chiến tại hồ** | [skill.md](skill.md) | Tóm tắt 1 trang ôn nhanh trước khi xuống nước |
-| **Mục lục toàn sách** | [SUMMARY.md](SUMMARY.md) | 25 chương chuyên khảo (Bơi Sải + Bơi Ếch) + 9 kho Knowledge Base (~178.000 từ) |
+| **Mục lục toàn sách** | [SUMMARY.md](SUMMARY.md) | 26 chương chuyên khảo (Bơi Sải + Bơi Ếch + Sprint & Marathon) + 9 kho Knowledge Base |
+| **Module Bơi Sải Sprint & Marathon** | [26-freestyle-sprint-and-marathon/sprint-vs-marathon-biomechanics.md](26-freestyle-sprint-and-marathon/sprint-vs-marathon-biomechanics.md) | 5 chương + 6 hình PNG: Chuyển động, Cơ Core, Hơi thở Oxy, Dinh dưỡng Marathon & Giáo án 8 tuần |
 | **Chuyên đề Bơi Ếch Hiện Đại** | [25-breaststroke/overview-and-biomechanics.md](25-breaststroke/overview-and-biomechanics.md) | Trọn bộ 5 chương: Sóng thân, Tay EVF, Whip Kick bảo vệ gối, Thở & Pullout 12+ Drills |
 | **Chuyên đề Hơi thở & Oxy** | [07-breathing/oxygen-physiology-brain-heart-muscle.md](07-breathing/oxygen-physiology-brain-heart-muscle.md) | Cách vận hành Oxy nuôi Não, Tim & Cơ bắp, Hiệu ứng Bohr & BOLT Score |
 | **Thư viện 16 cuốn sách** | [books/swimming-and-breathing-library.md](books/swimming-and-breathing-library.md) | Tổng hợp tinh hoa 16 cuốn sách kinh điển về Bơi Sải, Bơi Ếch & Hơi thở |
@@ -19,7 +20,7 @@
 | **Thuật ngữ Anh–Việt** | [24-appendix/glossary.md](24-appendix/glossary.md) | Chuẩn hóa 6 nhóm thuật ngữ bơi sải quốc tế |
 | **Giáo án 24 tuần** | [22-training-plan/overview-and-css-testing.md](22-training-plan/overview-and-css-testing.md) | Lộ trình 6 Block cho lịch 3, 4, 5 & 6 buổi/tuần |
 | **Tự chấm điểm 100đ** | [23-checklists/self-evaluation.md](23-checklists/self-evaluation.md) | Checklist 20 tiêu chí đánh giá định kỳ mỗi 4 tuần |
-| **Thư viện hình ảnh** | [images/README.md](images/README.md) | 12 hình minh họa kỹ thuật & bài tập chuẩn MIT |
+| **Thư viện hình ảnh** | [images/README.md](images/README.md) | 33 hình minh họa kỹ thuật & bài tập chuẩn MIT (PNG 16:9) |
 | **Thư viện sơ đồ** | [mermaid/diagrams-library.md](mermaid/diagrams-library.md) | Sơ đồ luồng chuyển động & cây chẩn đoán 4 tầng |
 
 ---

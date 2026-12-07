@@ -137,6 +137,17 @@
 
 ---
 
+## Phần VII — Module Mở Rộng Chuyên Sâu: Bơi Sải Nhanh (`Sprint`) & Bơi Marathon (`26-freestyle-sprint-and-marathon/`)
+
+- **26. Bơi Sải Chuyên Sâu: Tốc Độ (`Sprint`) & Đường Dài (`Marathon`)**
+  - [Phân Tích Chuyển Động & Cơ Sinh Học: Bơi Nhanh vs Bơi Marathon (`Sprint vs Marathon Biomechanics`)](26-freestyle-sprint-and-marathon/sprint-vs-marathon-biomechanics.md)
+  - [Cơ Core, Xoay Trục & Hệ Truyền Lực Theo Cự Ly (`Core Power & Kinetic Engine`)](26-freestyle-sprint-and-marathon/core-power-and-kinetic-engine.md)
+  - [Chiến Lược Hơi Thở & Vận Hành Oxy (`Breathing & Oxygen Mastery`)](26-freestyle-sprint-and-marathon/breathing-and-oxygen-mastery.md)
+  - [Chiến Thuật Bơi Marathon: Chia Tốc Độ, Dinh Dưỡng, Sóng & Tâm Lý (`Marathon Pacing & Fueling`)](26-freestyle-sprint-and-marathon/marathon-pacing-fueling-and-open-water.md)
+  - [Hệ Thống Bài Tập Drills & Giáo Án Thực Chiến (`Sprint & Marathon Workouts`)](26-freestyle-sprint-and-marathon/sprint-and-marathon-workouts-drills.md)
+
+---
+
 ## Kho Tri Thức Mở Rộng (`Knowledge Base`)
 
 - **Phân Tích VĐV Olympic (`athletes/`)**
@@ -154,5 +165,5 @@
   - [Tóm Tắt 10 Nghiên Cứu Khoa Học Nền Tảng (`Research Summaries`)](papers/research-summaries.md)
   - [Chuẩn Dữ Liệu Huấn Luyện AI (`Dataset Schema`)](datasets/dataset-schema.md)
   - [Danh Mục Video Tham Khảo Chuẩn (`Reference Video Catalog`)](videos/reference-video-catalog.md)
-  - [Thư Viện 12 Hình Minh Họa PNG (`Images`)](images/README.md)
+  - [Thư Viện 33 Hình Minh Họa PNG (`Images`)](images/README.md)
   - [Thư Viện Sơ Đồ Luồng Mermaid (`Diagrams Library`)](mermaid/diagrams-library.md)
